@@ -12,6 +12,8 @@ let MenuCatalogTable;
 let OrderSummaryPanel;
 let DEFAULT_CUSTOMIZATION;
 let buildCartKey;
+let isChickenMenu;
+let isGeneralStockMenu;
 
 const CHICKEN_MENU = {
   id: 'm1',
@@ -35,6 +37,17 @@ before(async () => {
     await vite.ssrLoadModule('/src/components/organisms/index.js'));
   ({ DEFAULT_CUSTOMIZATION } = await vite.ssrLoadModule('/src/constants/domain.js'));
   ({ buildCartKey } = await vite.ssrLoadModule('/src/hooks/useOrderDraft.js'));
+  ({ isChickenMenu, isGeneralStockMenu } = await vite.ssrLoadModule('/src/utils/chicken.js'));
+});
+
+test('menu kategori Makanan memakai stok ayam hanya jika namanya menyebut ayam atau chicken', () => {
+  assert.equal(isChickenMenu({ category: 'Makanan', name: 'Dori Katsu' }), false);
+  assert.equal(isGeneralStockMenu({ category: 'Makanan', name: 'Dori Katsu' }), true);
+  assert.equal(isChickenMenu({ category: 'Makanan', name: 'Nasi Chicken Katsu' }), true);
+  assert.equal(isChickenMenu({ category: 'Makanan', name: 'ChickenKatsu' }), true);
+  assert.equal(isChickenMenu({ category: 'Makanan', name: 'AyamGeprek' }), true);
+  assert.equal(isChickenMenu({ category: 'Makanan', name: 'Nasi Ayam Geprek' }), true);
+  assert.equal(isGeneralStockMenu({ category: 'Minuman', name: 'Es Ayam?' }), false);
 });
 
 after(async () => {
@@ -116,6 +129,17 @@ test('MenuFormModal menampilkan input stok hanya untuk kategori ayam, dengan lab
     React.createElement(MenuFormModal, { ...props, form: { ...form, category: 'Minuman' }, fieldErrors: {} })
   );
   assert.equal(drinkHtml.includes('menu-stokDada'), false);
+
+  const doriHtml = renderToStaticMarkup(
+    React.createElement(MenuFormModal, {
+      ...props,
+      form: { ...form, name: 'Dori Katsu', category: 'Makanan', stokUmum: 8 },
+      fieldErrors: {},
+    })
+  );
+  assert.ok(doriHtml.includes('Pengaturan Stok Menu'));
+  assert.ok(doriHtml.includes('id="menu-stokUmum"'));
+  assert.equal(doriHtml.includes('menu-stokDada'), false);
 });
 
 test('MenuCatalogTable menampilkan stok per bagian untuk menu ayam saja', () => {

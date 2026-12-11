@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { CHICKEN_PARTS } from '../../constants/domain.js';
 import { buildCartKey, sumCartQtyForPart } from '../../hooks/useOrderDraft.js';
-import { getPartStock, isChickenMenu } from '../../utils/chicken.js';
+import { getPartStock, isChickenMenu, isGeneralStockMenu } from '../../utils/chicken.js';
 import { formatRupiah } from '../../utils/format.js';
 import AlertBanner from '../atoms/AlertBanner.jsx';
 import Button from '../atoms/Button.jsx';
@@ -70,6 +70,7 @@ export default function CashierOrderModal({
           <div className="divide-y divide-[#F1EAE0] border border-[#E7DFD3] rounded-xl max-h-56 overflow-y-auto">
             {menus.map((menu) => {
               const chicken = isChickenMenu(menu);
+              const generalStock = isGeneralStockMenu(menu);
               const selectedPart = partByMenu[menu.id] || CHICKEN_PARTS[0].value;
               const lineKey = chicken
                 ? buildCartKey(menu.id, { chickenPart: selectedPart })
@@ -81,6 +82,7 @@ export default function CashierOrderModal({
                     getPartStock(menu, selectedPart) - sumCartQtyForPart(draftCart, menu.id, selectedPart)
                   )
                 : null;
+              const generalRemaining = generalStock ? Math.max(0, Number(menu.stokUmum) - qty) : null;
               return (
                 <div
                   key={menu.id}
@@ -118,7 +120,9 @@ export default function CashierOrderModal({
                       itemName={menu.name}
                       qty={qty}
                       variant="plain"
-                      disableIncrement={chicken && remaining <= 0}
+                      disableIncrement={
+                        (chicken && remaining <= 0) || (generalStock && generalRemaining <= 0)
+                      }
                       onDecrement={() => onAdjustQty?.(lineKey, -1)}
                       onIncrement={() => onAdjustQty?.(lineKey, 1)}
                     />

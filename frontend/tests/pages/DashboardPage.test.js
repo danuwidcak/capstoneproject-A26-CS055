@@ -6,6 +6,7 @@ import { createServer } from 'vite';
 
 let vite;
 let DashboardPage;
+let DashboardAnalytics;
 
 const SAMPLE_SUMMARY = {
   totalRevenue: 450000,
@@ -42,6 +43,7 @@ before(async () => {
     logLevel: 'silent',
   });
   ({ default: DashboardPage } = await vite.ssrLoadModule('/src/pages/DashboardPage.jsx'));
+  ({ default: DashboardAnalytics } = await vite.ssrLoadModule('/src/components/organisms/DashboardAnalytics.jsx'));
 });
 
 after(async () => {
@@ -50,7 +52,7 @@ after(async () => {
 
 test('DashboardPage dengan initialSummary merender MetricCard Menu Terlaris dengan line-clamp-2, grafik gap-1.5 sm:gap-3, dan tombol AI 44px', () => {
   const html = renderToStaticMarkup(
-    React.createElement(DashboardPage, { initialSummary: SAMPLE_SUMMARY })
+    React.createElement(DashboardPage, { initialSummary: SAMPLE_SUMMARY, initialView: 'operational' })
   );
 
   assert.ok(html.includes('Nasi Ayam Geprek Sambal Matah Spesial Jumbo'));
@@ -81,5 +83,45 @@ test('DashboardPage dengan initialSummary merender MetricCard Menu Terlaris deng
   assert.equal(html.includes('#8C7E73'), false);
   assert.equal(html.includes('focus:outline-none'), false);
   assert.equal(html.includes('—'), false);
+  assertAllSvgsHidden(html);
+});
+
+test('DashboardAnalytics merender KPI, tren 7 hari, kontributor pendapatan, insight, dan definisi KPI', () => {
+  const data = {
+    period: { startDate: '2026-12-05', endDate: '2026-12-11' },
+    metrics: {
+      netRevenue: 259000,
+      validTransactions: 6,
+      totalTransactions: 7,
+      cancelledTransactions: 1,
+      averageOrderValue: 43167,
+      cancellationRate: 14.3,
+      peakHour: '12:00',
+      peakHourOrders: 3,
+    },
+    dailyRevenue: Array.from({ length: 7 }, (_, index) => ({
+      date: `2026-12-${String(index + 5).padStart(2, '0')}`,
+      revenue: index * 10000,
+    })),
+    topMenus: [{ name: 'Ayam Geprek', qty: 12, revenue: 180000 }],
+    insights: ['Kontributor utama: Ayam Geprek.'],
+  };
+  const html = renderToStaticMarkup(React.createElement(DashboardAnalytics, { data }));
+
+  for (const text of [
+    'Dashboard Analitik',
+    'Pendapatan Bersih',
+    'Rata-rata Nilai Transaksi',
+    'Tingkat Pembatalan',
+    'Jam Pesanan Teramai',
+    'Pendapatan Menurut Hari',
+    'Menu Penyumbang Pendapatan',
+    'Insight dan Rekomendasi',
+    'Definisi KPI',
+    'Jam WIB',
+  ]) {
+    assert.ok(html.includes(text), `Dashboard analitik harus menampilkan ${text}`);
+  }
+  assert.equal((html.match(/role="listitem"/g) || []).length, 7);
   assertAllSvgsHidden(html);
 });

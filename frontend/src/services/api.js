@@ -1,5 +1,11 @@
 import { CHICKEN_PARTS } from '../constants/domain.js';
-import { getChickenPart, isChickenMenu, normalizeMenuStock, normalizeStockValue } from '../utils/chicken.js';
+import {
+  getChickenPart,
+  isChickenMenu,
+  isGeneralStockMenu,
+  normalizeMenuStock,
+  normalizeStockValue,
+} from '../utils/chicken.js';
 import { calculateOrderTotals } from '../utils/format.js';
 import { JWT_TTL_SECONDS, createJwt, parseJwt, verifyJwt } from '../utils/jwt.js';
 import {
@@ -26,6 +32,9 @@ const USE_MOCK = !API_BASE_URL;
 // Ambil dan normalisasi hanya field stok ayam yang dikirim (undefined = tidak diubah).
 function pickStockFields(source = {}) {
   const picked = {};
+  if (source.stokUmum !== undefined) {
+    picked.stokUmum = normalizeStockValue(source.stokUmum, 'Stok menu');
+  }
   for (const part of CHICKEN_PARTS) {
     if (source[part.stockField] !== undefined) {
       picked[part.stockField] = normalizeStockValue(
@@ -346,6 +355,16 @@ export const orderApi = {
         };
         current.qty += item.qty;
         requestedStock.set(key, current);
+      } else if (isGeneralStockMenu(menu)) {
+        const key = `${menu.id}::stokUmum`;
+        const current = requestedStock.get(key) || {
+          menuId: menu.id,
+          field: 'stokUmum',
+          label: 'menu',
+          qty: 0,
+        };
+        current.qty += item.qty;
+        requestedStock.set(key, current);
       }
     }
 
@@ -353,10 +372,9 @@ export const orderApi = {
       const menu = menus.find((entry) => entry.id === need.menuId);
       const availableStock = Number(menu?.[need.field]) || 0;
       if (need.qty > availableStock) {
-        throw new Error(
-          `Stok ayam ${need.label} untuk ${menu.name} tidak mencukupi. ` +
-            `Stok tersedia ${availableStock}, sedangkan pesanan membutuhkan ${need.qty}.`
-        );
+        const stockLabel = need.label === 'menu' ? 'Stok menu' : `Stok ayam ${need.label}`;
+        throw new Error(`${stockLabel} untuk ${menu.name} tidak mencukupi. ` +
+          `Stok tersedia ${availableStock}, sedangkan pesanan membutuhkan ${need.qty}.`);
       }
     }
 
@@ -412,6 +430,99 @@ export const orderApi = {
 };
 
 export const reportApi = {
+  async getDashboardAnalytics() {
+    if (!USE_MOCK) return request('/reports/analytics');
+
+    const orders = await orderApi.list();
+    const today = new Date();
+    const endDate = new Date(Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate()));
+    const startDate = new Date(endDate);
+    startDate.setUTCDate(startDate.getUTCDate() - 6);
+    const toDateKey = (date) => date.toISOString().slice(0, 10);
+    const periodStart = toDateKey(startDate);
+    const periodEnd = toDateKey(endDate);
+    const periodOrders = orders.filter((order) => {
+      const date = order.createdAt.slice(0, 10);
+      return date >= periodStart && date <= periodEnd;
+    });
+    const validOrders = periodOrders.filter((order) => order.status !== 'Dibatalkan');
+    const cancelledTransactions = periodOrders.length - validOrders.length;
+    const netRevenue = validOrders.reduce((sum, order) => sum + order.totalAmount, 0);
+
+    const menuMap = new Map();
+    const hourMap = new Map();
+    for (const order of validOrders) {
+      const hour = (new Date(order.createdAt).getUTCHours() + 7) % 24;
+      hourMap.set(hour, (hourMap.get(hour) || 0) + 1);
+      for (const item of order.items) {
+        const current = menuMap.get(item.name) || { name: item.name, qty: 0, revenue: 0 };
+        current.qty += item.qty;
+        current.revenue += item.subtotal;
+        menuMap.set(item.name, current);
+      }
+    }
+
+    const topMenus = [...menuMap.values()]
+      .sort((a, b) => b.revenue - a.revenue || b.qty - a.qty)
+      .slice(0, 5);
+    const peakEntry = [...hourMap.entries()].sort((a, b) => b[1] - a[1] || a[0] - b[0])[0];
+    const cancellationRate = periodOrders.length
+      ? Math.round((cancelledTransactions / periodOrders.length) * 1000) / 10
+      : 0;
+    const dailyMap = new Map();
+    for (let offset = 6; offset >= 0; offset -= 1) {
+      const day = new Date(endDate);
+      day.setUTCDate(day.getUTCDate() - offset);
+      const date = toDateKey(day);
+      dailyMap.set(date, { date, revenue: 0 });
+    }
+    for (const order of validOrders) {
+      const date = order.createdAt.slice(0, 10);
+      const entry = dailyMap.get(date);
+      if (entry) entry.revenue += order.totalAmount;
+    }
+
+    const insights = [];
+    if (topMenus[0]) {
+      const share = netRevenue ? Math.round((topMenus[0].revenue / netRevenue) * 100) : 0;
+      insights.push(
+        `Kontributor utama: ${topMenus[0].name} mencatat Rp${topMenus[0].revenue.toLocaleString('id-ID')} (${share}% pendapatan) dari ${topMenus[0].qty} porsi. Jaga ketersediaan stok dan evaluasi peluang bundling.`
+      );
+    }
+    if (cancellationRate > 0) {
+      insights.push(
+        `Pembatalan: tingkat pembatalan ${cancellationRate}% (${cancelledTransactions} dari ${periodOrders.length} pesanan). Tinjau alur konfirmasi dan catat alasan pembatalan.`
+      );
+    } else if (periodOrders.length > 0) {
+      insights.push('Tidak ada pesanan yang dibatalkan dalam periode ini. Pertahankan kejelasan informasi menu dan konfirmasi pesanan.');
+    }
+    if (peakEntry) {
+      insights.push(
+        `Jam ramai: pesanan valid paling banyak tercatat sekitar pukul ${String(peakEntry[0]).padStart(2, '0')}:00 WIB. Sesuaikan persiapan stok dan kapasitas layanan menjelang jam tersebut.`
+      );
+    }
+    if (periodOrders.length === 0) {
+      insights.push('Belum ada transaksi dalam 7 hari terakhir. Insight akan muncul setelah pesanan mulai tercatat.');
+    }
+
+    return {
+      period: { startDate: periodStart, endDate: periodEnd },
+      metrics: {
+        netRevenue,
+        validTransactions: validOrders.length,
+        totalTransactions: periodOrders.length,
+        cancelledTransactions,
+        averageOrderValue: validOrders.length ? Math.round(netRevenue / validOrders.length) : 0,
+        cancellationRate,
+        peakHour: peakEntry ? `${String(peakEntry[0]).padStart(2, '0')}:00` : null,
+        peakHourOrders: peakEntry?.[1] || 0,
+      },
+      dailyRevenue: [...dailyMap.values()],
+      topMenus,
+      insights,
+    };
+  },
+
   async getDashboardSummary() {
     if (!USE_MOCK) return request('/reports/summary');
     const orders = await orderApi.list();
@@ -461,7 +572,7 @@ export const reportApi = {
     if (simulateError) {
       throw new Error('Layanan AI sedang tidak tersedia. Menampilkan ringkasan statistik standar.');
     }
-    if (!USE_MOCK) return request('/ai/insights');
+    if (!USE_MOCK) return request('/reports/ai/insights');
     const summary = await reportApi.getDashboardSummary();
     if (summary.totalTransactions === 0) {
       return {

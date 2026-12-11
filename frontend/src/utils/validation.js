@@ -1,4 +1,5 @@
 import { CHICKEN_PARTS, MENU_CATEGORIES } from '../constants/domain.js';
+import { isChickenMenu, isGeneralStockMenu } from './chicken.js';
 import { validateOrderItems } from './format.js';
 
 export const VALID_MENU_CATEGORIES = MENU_CATEGORIES;
@@ -121,13 +122,21 @@ export function validateMenuInput(payload = {}, { isPartial = false } = {}) {
     }
   }
 
-  // Stok ayam per bagian: hanya divalidasi bila dikirim (menu non-ayam boleh mengirim 0).
-  for (const part of CHICKEN_PARTS) {
-    const raw = payload[part.stockField];
-    if (raw === undefined) continue;
-    const value = Number(raw);
-    if (raw === '' || raw === null || !Number.isInteger(value) || value < 0) {
-      errors[part.stockField] = `Stok ayam ${part.label.toLowerCase()} harus berupa bilangan bulat minimal 0.`;
+  if (isChickenMenu(payload)) {
+    for (const part of CHICKEN_PARTS) {
+      const raw = payload[part.stockField];
+      if (raw === undefined) continue;
+      const value = Number(raw);
+      if (raw === '' || raw === null || !Number.isInteger(value) || value < 0) {
+        errors[part.stockField] = `Stok ayam ${part.label.toLowerCase()} harus berupa bilangan bulat minimal 0.`;
+      }
+    }
+  }
+
+  if (isGeneralStockMenu(payload) && payload.stokUmum !== undefined) {
+    const value = Number(payload.stokUmum);
+    if (payload.stokUmum === '' || payload.stokUmum === null || !Number.isInteger(value) || value < 0) {
+      errors.stokUmum = 'Stok menu harus berupa bilangan bulat minimal 0.';
     }
   }
 

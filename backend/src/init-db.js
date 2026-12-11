@@ -24,6 +24,17 @@ try {
   const currentDir = path.dirname(fileURLToPath(import.meta.url));
   const schema = await readFile(path.resolve(currentDir, '../database/schema.sql'), 'utf8');
   await connection.query(schema);
+  const [[stockColumn]] = await connection.query(
+    `SELECT COUNT(*) AS count
+     FROM information_schema.COLUMNS
+     WHERE TABLE_SCHEMA = ? AND TABLE_NAME = 'menus' AND COLUMN_NAME = 'stok_umum'`,
+    [dbName]
+  );
+  if (Number(stockColumn.count) === 0) {
+    await connection.query(
+      'ALTER TABLE menus ADD COLUMN stok_umum INT UNSIGNED NOT NULL DEFAULT 0 AFTER available'
+    );
+  }
   console.log(`Database ${dbName} dan tabel PesanKu berhasil disiapkan.`);
 } finally {
   await connection.end();

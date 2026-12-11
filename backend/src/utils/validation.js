@@ -10,6 +10,7 @@ export const CHICKEN_PART_COLUMNS = {
 };
 
 const STOCK_FIELD_MAP = {
+  stokUmum: 'stok_umum',
   stokDada: 'stok_dada',
   stokPahaBawah: 'stok_paha_bawah',
   stokSayap: 'stok_sayap',
@@ -75,15 +76,33 @@ export function validateMenuPayload(body = {}, { partial = false } = {}) {
     else errors.available = 'Status ketersediaan menu tidak valid.';
   }
 
-  for (const [apiField, dbColumn] of Object.entries(STOCK_FIELD_MAP)) {
-    if (!partial || has(apiField)) {
-      const raw = body[apiField] ?? (partial ? undefined : 0);
-      if (raw === undefined) continue;
-      const value = Number(raw);
-      if (raw === '' || raw === null || !Number.isInteger(value) || value < 0 || value > 1000000) {
-        const label = apiField.replace('stok', '').replace(/([A-Z])/g, ' $1').trim().toLowerCase();
-        errors[apiField] = `Stok ayam ${label} harus berupa bilangan bulat minimal 0.`;
-      } else data[dbColumn] = value;
+  const inventoryContextProvided =
+    !partial || has('name') || has('category') || Object.keys(STOCK_FIELD_MAP).some(has);
+  if (inventoryContextProvided) {
+    const name = String(data.name ?? body.name ?? '').trim();
+    const category = String(data.category ?? body.category ?? 'Makanan');
+    const chickenStock =
+      category === 'Paket' || (category === 'Makanan' && /(?:ayam|chicken)/i.test(name));
+    const generalStock = category === 'Makanan' && !chickenStock;
+
+    for (const [apiField, dbColumn] of Object.entries(STOCK_FIELD_MAP)) {
+      const isGeneralField = apiField === 'stokUmum';
+      const applies = isGeneralField ? generalStock : chickenStock;
+      if (!applies) {
+        if (!partial || has('name') || has('category')) data[dbColumn] = 0;
+        continue;
+      }
+      if (!partial || has(apiField)) {
+        const raw = body[apiField] ?? (partial ? undefined : 0);
+        if (raw === undefined) continue;
+        const value = Number(raw);
+        if (raw === '' || raw === null || !Number.isInteger(value) || value < 0 || value > 1000000) {
+          const label = isGeneralField
+            ? 'menu'
+            : `ayam ${apiField.replace('stok', '').replace(/([A-Z])/g, ' $1').trim().toLowerCase()}`;
+          errors[apiField] = `Stok ${label} harus berupa bilangan bulat antara 0 hingga 1.000.000.`;
+        } else data[dbColumn] = value;
+      }
     }
   }
 

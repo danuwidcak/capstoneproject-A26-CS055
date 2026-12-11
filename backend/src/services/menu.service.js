@@ -11,6 +11,7 @@ function mapMenu(row) {
     price: Number(row.price),
     available: Boolean(row.available),
     description: row.description || '',
+    stokUmum: Number(row.stok_umum || 0),
     stokDada: Number(row.stok_dada || 0),
     stokPahaBawah: Number(row.stok_paha_bawah || 0),
     stokSayap: Number(row.stok_sayap || 0),
@@ -28,8 +29,8 @@ export async function createMenu(body) {
   const id = randomUUID();
   await pool.execute(
     `INSERT INTO menus
-      (id, name, category, price, description, available, stok_dada, stok_paha_bawah, stok_sayap, stok_paha_atas)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+      (id, name, category, price, description, available, stok_umum, stok_dada, stok_paha_bawah, stok_sayap, stok_paha_atas)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
     [
       id,
       data.name,
@@ -37,6 +38,7 @@ export async function createMenu(body) {
       data.price,
       data.description,
       data.available ? 1 : 0,
+      data.stok_umum ?? 0,
       data.stok_dada ?? 0,
       data.stok_paha_bawah ?? 0,
       data.stok_sayap ?? 0,
@@ -53,17 +55,29 @@ export async function getMenuById(id) {
 }
 
 export async function updateMenu(id, body) {
-  const data = validateMenuPayload(body, { partial: true });
+  const [rows] = await pool.execute('SELECT * FROM menus WHERE id = ? LIMIT 1', [id]);
+  if (!rows.length) throw new HttpError(404, 'Menu tidak ditemukan.');
+
+  const existing = rows[0];
+  const data = validateMenuPayload({
+    name: existing.name,
+    category: existing.category,
+    price: Number(existing.price),
+    description: existing.description || '',
+    available: Boolean(existing.available),
+    stokUmum: Number(existing.stok_umum || 0),
+    stokDada: Number(existing.stok_dada || 0),
+    stokPahaBawah: Number(existing.stok_paha_bawah || 0),
+    stokSayap: Number(existing.stok_sayap || 0),
+    stokPahaAtas: Number(existing.stok_paha_atas || 0),
+    ...body,
+  });
   const fields = Object.entries(data);
   if (!fields.length) throw new HttpError(400, 'Tidak ada data menu yang diperbarui.');
 
   const assignments = fields.map(([column]) => `\`${column}\` = ?`).join(', ');
   const values = fields.map(([column, value]) => (column === 'available' ? (value ? 1 : 0) : value));
-  const [result] = await pool.execute(`UPDATE menus SET ${assignments} WHERE id = ?`, [...values, id]);
-  if (result.affectedRows === 0) {
-    const [exists] = await pool.execute('SELECT id FROM menus WHERE id = ? LIMIT 1', [id]);
-    if (!exists.length) throw new HttpError(404, 'Menu tidak ditemukan.');
-  }
+  await pool.execute(`UPDATE menus SET ${assignments} WHERE id = ?`, [...values, id]);
   return getMenuById(id);
 }
 

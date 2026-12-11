@@ -2,18 +2,52 @@ import { useEffect, useState } from 'react';
 import { Clock, ReceiptText, TrendingUp, Trophy } from 'lucide-react';
 import { reportApi } from '../services/api.js';
 import { formatRupiah } from '../utils/format.js';
+import Button from '../components/atoms/Button.jsx';
 import { MetricCard, PageHeader } from '../components/molecules/index.js';
 import {
   AiInsightSection,
+  DashboardAnalytics,
   SalesTrendChart,
   TopMenusCard,
 } from '../components/organisms/index.js';
 
-export default function DashboardPage({ initialSummary = null } = {}) {
+export default function DashboardPage({ initialSummary = null, initialView = 'analytics' } = {}) {
   const [summary, setSummary] = useState(initialSummary);
+  const [activeView, setActiveView] = useState(initialView);
+  const [loadingSummary, setLoadingSummary] = useState(!initialSummary);
+  const [summaryError, setSummaryError] = useState('');
+  const [analytics, setAnalytics] = useState(null);
+  const [loadingAnalytics, setLoadingAnalytics] = useState(false);
+  const [analyticsError, setAnalyticsError] = useState('');
   const [aiInsight, setAiInsight] = useState(null);
   const [aiError, setAiError] = useState('');
   const [loadingAi, setLoadingAi] = useState(true);
+
+  async function loadAnalytics() {
+    setLoadingAnalytics(true);
+    setAnalyticsError('');
+    try {
+      setAnalytics(await reportApi.getDashboardAnalytics());
+    } catch (err) {
+      setAnalytics(null);
+      setAnalyticsError(err.message || 'Analisis penjualan gagal dimuat.');
+    } finally {
+      setLoadingAnalytics(false);
+    }
+  }
+
+  async function loadSummary() {
+    setLoadingSummary(true);
+    setSummaryError('');
+    try {
+      setSummary(await reportApi.getDashboardSummary());
+    } catch (err) {
+      setSummary(null);
+      setSummaryError(err.message || 'Ringkasan penjualan gagal dimuat.');
+    } finally {
+      setLoadingSummary(false);
+    }
+  }
 
   async function loadAi(simulateError = false) {
     setLoadingAi(true);
@@ -30,59 +64,97 @@ export default function DashboardPage({ initialSummary = null } = {}) {
   }
 
   useEffect(() => {
-    if (!initialSummary) {
-      reportApi.getDashboardSummary().then(setSummary);
-    }
+    if (initialSummary) {
+      setSummary(initialSummary);
+      setLoadingSummary(false);
+    } else loadSummary();
     loadAi(false);
   }, [initialSummary]);
 
-  if (!summary) {
-    return <p className="text-sm text-[#6B5E54]">Memuat ringkasan penjualan...</p>;
-  }
+  useEffect(() => {
+    if (activeView === 'analytics' && !analytics && !loadingAnalytics) loadAnalytics();
+  }, [activeView]);
 
   return (
     <div className="space-y-6">
       <PageHeader
-        title="Dashboard Penjualan"
-        subtitle="Ringkasan performa transaksi Warung Nasi Ayam Mak Nyus secara real-time."
+        title="Dashboard"
+        subtitle="Pantau operasional harian dan analisis performa bisnis dalam satu tempat."
       />
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
-        <MetricCard
-          icon={TrendingUp}
-          label="Total Pendapatan"
-          value={formatRupiah(summary.totalRevenue)}
-          accent="text-[#C84B24]"
-        />
-        <MetricCard
-          icon={ReceiptText}
-          label="Jumlah Transaksi"
-          value={`${summary.totalTransactions} transaksi`}
-        />
-        <MetricCard
-          icon={Clock}
-          label="Pesanan Aktif"
-          value={`${summary.activeOrders} pesanan`}
-        />
-        <MetricCard
-          icon={Trophy}
-          label="Menu Terlaris"
-          value={summary.topMenus[0]?.name || 'Belum ada data'}
-          sub={summary.topMenus[0] ? `${summary.topMenus[0].qty} porsi terjual` : ''}
-        />
+      <div role="tablist" aria-label="Jenis dashboard" className="flex flex-wrap gap-2">
+        <Button
+          role="tab"
+          aria-selected={activeView === 'operational'}
+          variant={activeView === 'operational' ? 'pill-active' : 'pill'}
+          onClick={() => setActiveView('operational')}
+        >
+          Dashboard Operasional
+        </Button>
+        <Button
+          role="tab"
+          aria-selected={activeView === 'analytics'}
+          variant={activeView === 'analytics' ? 'pill-active' : 'pill'}
+          onClick={() => setActiveView('analytics')}
+        >
+          Dashboard Analitik
+        </Button>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
-        <SalesTrendChart dailySales={summary.dailySales} />
-        <TopMenusCard topMenus={summary.topMenus} />
-      </div>
+      {activeView === 'analytics' ? (
+        <DashboardAnalytics
+          data={analytics}
+          loading={loadingAnalytics}
+          error={analyticsError}
+          onRetry={loadAnalytics}
+        />
+      ) : loadingSummary ? (
+        <p role="status" className="text-sm text-[#6B5E54]">Memuat ringkasan penjualan...</p>
+      ) : !summary ? (
+        <div role="alert" className="rounded-lg border border-red-200 bg-red-50 p-4">
+          <p className="text-sm text-red-900">{summaryError}</p>
+          <Button className="mt-3" onClick={loadSummary}>Coba Lagi</Button>
+        </div>
+      ) : (
+        <>
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
+            <MetricCard
+              icon={TrendingUp}
+              label="Total Pendapatan"
+              value={formatRupiah(summary.totalRevenue)}
+              accent="text-[#C84B24]"
+            />
+            <MetricCard
+              icon={ReceiptText}
+              label="Jumlah Transaksi"
+              value={`${summary.totalTransactions} transaksi`}
+            />
+            <MetricCard
+              icon={Clock}
+              label="Pesanan Aktif"
+              value={`${summary.activeOrders} pesanan`}
+            />
+            <MetricCard
+              icon={Trophy}
+              label="Menu Terlaris"
+              value={summary.topMenus[0]?.name || 'Belum ada data'}
+              sub={summary.topMenus[0] ? `${summary.topMenus[0].qty} porsi terjual` : ''}
+            />
+          </div>
 
-      <AiInsightSection
-        loadingAi={loadingAi}
-        aiError={aiError}
-        aiInsight={aiInsight}
-        onReload={loadAi}
-      />
+          <div className="grid grid-cols-1 gap-5 lg:grid-cols-12">
+            <SalesTrendChart dailySales={summary.dailySales} />
+            <TopMenusCard topMenus={summary.topMenus} />
+          </div>
+
+          <AiInsightSection
+            loadingAi={loadingAi}
+            aiError={aiError}
+            aiInsight={aiInsight}
+            onReload={loadAi}
+          />
+        </>
+      )}
     </div>
   );
 }

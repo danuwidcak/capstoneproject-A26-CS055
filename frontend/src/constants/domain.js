@@ -4,7 +4,7 @@ export const MENU_CATEGORY_FILTERS = ['Semua', ...MENU_CATEGORIES];
 export const ORDER_STATUS_OPTIONS = ['Menunggu', 'Diproses', 'Selesai', 'Dibatalkan'];
 export const ORDER_STATUS_FILTERS = ['Semua', ...ORDER_STATUS_OPTIONS];
 
-// Kategori menu yang memakai ayam sehingga stok dan kustomisasi per bagian ayam berlaku.
+// Paket tetap memakai stok ayam; Makanan memakai stok ayam bila nama menyebut ayam/chicken.
 export const CHICKEN_MENU_CATEGORIES = ['Makanan', 'Paket'];
 
 export const CHICKEN_PARTS = [

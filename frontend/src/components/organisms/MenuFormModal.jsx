@@ -1,5 +1,5 @@
 import { CHICKEN_PARTS } from '../../constants/domain.js';
-import { isChickenMenu } from '../../utils/chicken.js';
+import { isChickenMenu, isGeneralStockMenu } from '../../utils/chicken.js';
 import AlertBanner from '../atoms/AlertBanner.jsx';
 import Button from '../atoms/Button.jsx';
 import Checkbox from '../atoms/Checkbox.jsx';
@@ -118,6 +118,25 @@ export default function MenuFormModal({
                 );
               })}
             </div>
+          </fieldset>
+        )}
+
+        {isGeneralStockMenu(form) && (
+          <fieldset className="rounded-xl border border-[#E7DFD3] bg-[#FAF7F2] p-4">
+            <legend className="px-1 text-sm font-bold text-[#1F1915]">Pengaturan Stok Menu</legend>
+            <p className="mb-3 text-xs text-[#6B5E54]">Masukkan jumlah porsi atau unit yang tersedia.</p>
+            <FormField id="menu-stokUmum" label="Stok tersedia" error={fieldErrors.stokUmum}>
+              <Input
+                id="menu-stokUmum"
+                type="number"
+                min="0"
+                step="1"
+                value={form.stokUmum ?? 0}
+                error={fieldErrors.stokUmum}
+                onChange={(e) => onChangeForm({ ...form, stokUmum: e.target.value }, 'stokUmum')}
+                className="tabular-nums"
+              />
+            </FormField>
           </fieldset>
         )}
 

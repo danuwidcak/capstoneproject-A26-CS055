@@ -1,6 +1,6 @@
 import { Pencil, Trash2 } from 'lucide-react';
 import { CHICKEN_PARTS } from '../../constants/domain.js';
-import { isChickenMenu } from '../../utils/chicken.js';
+import { isChickenMenu, isGeneralStockMenu } from '../../utils/chicken.js';
 import { formatRupiah } from '../../utils/format.js';
 import Button from '../atoms/Button.jsx';
 import Card from '../atoms/Card.jsx';
@@ -59,6 +59,9 @@ export default function MenuCatalogTable({
                   <ChickenStockList menu={menu} />
                 </div>
               )}
+              {isGeneralStockMenu(menu) && (
+                <p className="text-xs font-bold text-[#1F1915]">Stok menu: {Number(menu.stokUmum) || 0}</p>
+              )}
 
               <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-[#F1EAE0]">
                 <Button
@@ -108,7 +111,7 @@ export default function MenuCatalogTable({
                 <th className="py-3 px-4">Kategori</th>
                 <th className="py-3 px-4 text-right">Harga</th>
                 <th className="py-3 px-4">Status</th>
-                <th className="py-3 px-4">Stok Ayam</th>
+                <th className="py-3 px-4">Stok Menu</th>
                 <th className="py-3 px-4 text-right">Aksi</th>
               </tr>
             </thead>
@@ -146,6 +149,8 @@ export default function MenuCatalogTable({
                     <td className="py-3.5 px-4 min-w-[210px]">
                       {isChickenMenu(menu) ? (
                         <ChickenStockList menu={menu} />
+                      ) : isGeneralStockMenu(menu) ? (
+                        <span className="text-xs font-semibold text-[#1F1915]">Stok umum: {Number(menu.stokUmum) || 0}</span>
                       ) : (
                         <span className="text-xs text-[#6B5E54]">Tidak berlaku</span>
                       )}

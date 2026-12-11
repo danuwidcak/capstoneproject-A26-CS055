@@ -6,7 +6,9 @@ import {
   validateOrderStatus,
 } from '../utils/validation.js';
 
-const CHICKEN_CATEGORIES = new Set(['Makanan', 'Paket']);
+function isChickenMenu(menu) {
+  return menu.category === 'Paket' || (menu.category === 'Makanan' && /(?:ayam|chicken)/i.test(menu.name));
+}
 
 function toIso(value) {
   if (value instanceof Date) return value.toISOString();
@@ -124,7 +126,7 @@ export async function createOrder(body) {
         options = item.options;
       }
 
-      if (CHICKEN_CATEGORIES.has(menu.category)) {
+      if (isChickenMenu(menu)) {
         const partValue = options?.chickenPart;
         const part = CHICKEN_PART_COLUMNS[partValue];
         if (!part) throw new HttpError(400, `Pilih bagian ayam untuk menu ${menu.name}.`);
@@ -133,6 +135,18 @@ export async function createOrder(body) {
           menuId,
           column: part.column,
           label: part.label,
+          stockLabel: `Stok ayam ${part.label.toLowerCase()}`,
+          menuName: menu.name,
+          qty: 0,
+        };
+        current.qty += qty;
+        stockRequirements.set(key, current);
+      } else if (menu.category === 'Makanan') {
+        const key = `${menuId}:stok_umum`;
+        const current = stockRequirements.get(key) || {
+          menuId,
+          column: 'stok_umum',
+          stockLabel: 'Stok menu',
           menuName: menu.name,
           qty: 0,
         };
@@ -156,7 +170,7 @@ export async function createOrder(body) {
       if (requirement.qty > available) {
         throw new HttpError(
           409,
-          `Stok ayam ${requirement.label} untuk ${requirement.menuName} tidak mencukupi. ` +
+          `${requirement.stockLabel} untuk ${requirement.menuName} tidak mencukupi. ` +
             `Stok tersedia ${available}, sedangkan pesanan membutuhkan ${requirement.qty}.`
         );
       }

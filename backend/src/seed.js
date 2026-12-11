@@ -47,11 +47,11 @@ try {
   );
 
   for (const menu of menus) {
-    const stock = menu.chicken ? [20, 20, 20, 20] : [0, 0, 0, 0];
+    const stock = menu.chicken ? [0, 20, 20, 20, 20] : [0, 0, 0, 0, 0];
     await pool.execute(
       `INSERT IGNORE INTO menus
-        (id, name, category, price, description, available, stok_dada, stok_paha_bawah, stok_sayap, stok_paha_atas)
-       VALUES (?, ?, ?, ?, ?, 1, ?, ?, ?, ?)`,
+        (id, name, category, price, description, available, stok_umum, stok_dada, stok_paha_bawah, stok_sayap, stok_paha_atas)
+       VALUES (?, ?, ?, ?, ?, 1, ?, ?, ?, ?, ?)`,
       [menu.id, menu.name, menu.category, menu.price, menu.description, ...stock]
     );
   }

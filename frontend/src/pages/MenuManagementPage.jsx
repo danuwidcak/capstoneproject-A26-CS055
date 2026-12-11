@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { Plus } from 'lucide-react';
 import { CHICKEN_STOCK_FIELDS } from '../constants/domain.js';
 import { menuApi } from '../services/api.js';
-import { isChickenMenu } from '../utils/chicken.js';
+import { isChickenMenu, isGeneralStockMenu } from '../utils/chicken.js';
 import { VALID_MENU_CATEGORIES, validateMenuInput } from '../utils/validation.js';
 import { AlertBanner, Button } from '../components/atoms/index.js';
 import { PageHeader, SearchInput } from '../components/molecules/index.js';
@@ -14,15 +14,19 @@ const EMPTY_FORM = {
   price: '',
   description: '',
   available: true,
+  stokUmum: 0,
   stokDada: 0,
   stokPahaBawah: 0,
   stokSayap: 0,
   stokPahaAtas: 0,
 };
 
-function pickStockFields(source, enabled) {
+function pickStockFields(source, chickenEnabled, generalEnabled) {
   return Object.fromEntries(
-    CHICKEN_STOCK_FIELDS.map((field) => [field, enabled ? source[field] : 0])
+    [
+      ...CHICKEN_STOCK_FIELDS.map((field) => [field, chickenEnabled ? source[field] : 0]),
+      ['stokUmum', generalEnabled ? source.stokUmum : 0],
+    ]
   );
 }
 
@@ -65,7 +69,7 @@ export default function MenuManagementPage({ initialMenus = [], initialModalOpen
       price: String(menu.price),
       description: menu.description || '',
       available: menu.available,
-      ...pickStockFields(menu, true),
+      ...pickStockFields(menu, isChickenMenu(menu), isGeneralStockMenu(menu)),
     });
     setFieldErrors({});
     setError('');
@@ -82,8 +86,9 @@ export default function MenuManagementPage({ initialMenus = [], initialModalOpen
   async function handleSave(e) {
     e.preventDefault();
     setError('');
-    // Stok hanya berlaku untuk menu ayam (Makanan/Paket); kategori lain disimpan sebagai 0.
-    const stock = pickStockFields(form, isChickenMenu(form));
+    const chickenStock = isChickenMenu(form);
+    const generalStock = isGeneralStockMenu(form);
+    const stock = pickStockFields(form, chickenStock, generalStock);
     const validation = validateMenuInput(
       {
         name: form.name,
@@ -108,6 +113,7 @@ export default function MenuManagementPage({ initialMenus = [], initialModalOpen
         price: Number(form.price),
         description: form.description,
         available: form.available,
+        stokUmum: Number(stock.stokUmum),
         ...Object.fromEntries(CHICKEN_STOCK_FIELDS.map((field) => [field, Number(stock[field])])),
       };
       if (editingId) {
@@ -154,7 +160,7 @@ export default function MenuManagementPage({ initialMenus = [], initialModalOpen
     <div className="space-y-5">
       <PageHeader
         title="Pengelolaan Menu"
-        subtitle="Tambah menu, ubah harga, kelola stok ayam, atur ketersediaan, atau hapus menu warung."
+        subtitle="Tambah menu, ubah harga, kelola stok menu atau stok ayam, atur ketersediaan, atau hapus menu warung."
         actions={
           <Button variant="primary" onClick={openCreate}>
             <Plus className="w-4 h-4" aria-hidden="true" />

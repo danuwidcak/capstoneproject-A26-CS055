@@ -34,7 +34,7 @@ app.get('/api/health', (_req, res) => {
 app.use('/api/auth', authRoutes);
 app.use('/api/menus', menuRoutes);
 app.use('/api/orders', orderRoutes);
-app.use('/api', reportRoutes);
+app.use('/api/reports', reportRoutes);
 
 app.use((_req, _res, next) => next(new HttpError(404, 'Endpoint tidak ditemukan.')));
 

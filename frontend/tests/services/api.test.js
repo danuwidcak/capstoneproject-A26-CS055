@@ -6,6 +6,7 @@ let vite;
 let authApi;
 let menuApi;
 let orderApi;
+let reportApi;
 let STORAGE_KEYS;
 let parseJwt;
 
@@ -35,7 +36,7 @@ before(async () => {
     optimizeDeps: { noDiscovery: true },
     logLevel: 'silent',
   });
-  ({ authApi, menuApi, orderApi, STORAGE_KEYS } = await vite.ssrLoadModule('/src/services/api.js'));
+  ({ authApi, menuApi, orderApi, reportApi, STORAGE_KEYS } = await vite.ssrLoadModule('/src/services/api.js'));
   ({ parseJwt } = await vite.ssrLoadModule('/src/utils/jwt.js'));
 });
 
@@ -216,4 +217,42 @@ test('orderApi.create menolak menu yang tidak tersedia dan menu non-ayam tidak m
       }),
     /sedang tidak tersedia/
   );
+});
+
+test('menu Makanan tanpa kata ayam/chicken memakai stok umum dan stok berkurang saat pesanan dibuat', async () => {
+  const menu = await menuApi.create({
+    name: 'Dori Katsu',
+    category: 'Makanan',
+    price: 18000,
+    stokUmum: '2',
+  });
+  assert.equal(menu.stokUmum, 2);
+
+  const item = { menuId: menu.id, name: menu.name, price: menu.price, qty: 3 };
+  await assert.rejects(
+    () => orderApi.create({ customerName: 'Budi', items: [item] }),
+    /Stok menu untuk Dori Katsu tidak mencukupi/
+  );
+  assert.equal((await menuApi.list()).find((entry) => entry.id === menu.id).stokUmum, 2);
+
+  await orderApi.create({ customerName: 'Budi', items: [{ ...item, qty: 1 }] });
+  assert.equal((await menuApi.list()).find((entry) => entry.id === menu.id).stokUmum, 1);
+});
+
+test('reportApi.getDashboardAnalytics menghitung KPI, tren 7 hari, menu, dan jam ramai dari transaksi valid', async () => {
+  const analytics = await reportApi.getDashboardAnalytics();
+
+  assert.equal(analytics.period.startDate <= analytics.period.endDate, true);
+  assert.equal(analytics.metrics.totalTransactions, 6);
+  assert.equal(analytics.metrics.validTransactions, 6);
+  assert.equal(analytics.metrics.cancelledTransactions, 0);
+  assert.equal(analytics.metrics.netRevenue, 259000);
+  assert.equal(analytics.metrics.averageOrderValue, 43167);
+  assert.equal(analytics.metrics.cancellationRate, 0);
+  assert.equal(analytics.dailyRevenue.length, 7);
+  assert.equal(analytics.dailyRevenue.reduce((total, day) => total + day.revenue, 0), 259000);
+  assert.equal(analytics.topMenus[0].name, 'Paket Geprek Komplit + Es Teh');
+  assert.equal(analytics.topMenus[0].revenue, 76000);
+  assert.ok(analytics.metrics.peakHour);
+  assert.ok(analytics.insights.some((insight) => insight.includes('WIB')));
 });

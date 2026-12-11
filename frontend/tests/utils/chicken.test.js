@@ -2,8 +2,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   describeOrderOptions,
+  getGeneralRemainingStock,
   getMenuRemainingStock,
   getRemainingPartStock,
+  isGeneralStockMenu,
   isChickenMenu,
   normalizeMenuStock,
   normalizeStockValue,
@@ -18,11 +20,21 @@ const MENU = {
   stokPahaAtas: 2,
 };
 
-test('isChickenMenu hanya true untuk kategori Makanan dan Paket', () => {
-  assert.equal(isChickenMenu({ category: 'Makanan' }), true);
+test('menu Makanan ayam ditentukan dari nama, sedangkan menu Paket tetap memakai stok ayam', () => {
+  assert.equal(isChickenMenu({ category: 'Makanan', name: 'Ayam Geprek' }), true);
+  assert.equal(isChickenMenu({ category: 'Makanan', name: 'Chicken Katsu' }), true);
+  assert.equal(isChickenMenu({ category: 'Makanan', name: 'ChickenKatsu' }), true);
+  assert.equal(isChickenMenu({ category: 'Makanan', name: 'Dori Katsu' }), false);
+  assert.equal(isGeneralStockMenu({ category: 'Makanan', name: 'Dori Katsu' }), true);
   assert.equal(isChickenMenu({ category: 'Paket' }), true);
   assert.equal(isChickenMenu({ category: 'Minuman' }), false);
   assert.equal(isChickenMenu(undefined), false);
+});
+
+test('stok umum berkurang sesuai jumlah menu yang sudah berada di keranjang', () => {
+  const menu = { id: 'm-dori', category: 'Makanan', name: 'Dori Katsu', stokUmum: 5 };
+  assert.equal(getGeneralRemainingStock(menu, [{ menuId: 'm-dori', qty: 2 }]), 3);
+  assert.equal(getGeneralRemainingStock(menu, [{ menuId: 'm-other', qty: 4 }]), 5);
 });
 
 test('sisa stok dikurangi qty di keranjang untuk menu dan bagian ayam yang sama', () => {
@@ -44,6 +56,7 @@ test('normalizeStockValue menolak nilai bukan bilangan bulat >= 0, normalizeMenu
   assert.throws(() => normalizeStockValue(''));
 
   const normalized = normalizeMenuStock({ id: 'x', stokDada: '4', stokSayap: -2 });
+  assert.equal(normalized.stokUmum, 0);
   assert.equal(normalized.stokDada, 4);
   assert.equal(normalized.stokSayap, 0);
   assert.equal(normalized.stokPahaBawah, 0);

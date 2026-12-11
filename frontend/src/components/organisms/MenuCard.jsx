@@ -1,25 +1,30 @@
 import { Flame, Plus } from 'lucide-react';
-import { isChickenMenu } from '../../utils/chicken.js';
+import { isChickenMenu, isGeneralStockMenu } from '../../utils/chicken.js';
 import { formatRupiah } from '../../utils/format.js';
 import Badge from '../atoms/Badge.jsx';
 import Button from '../atoms/Button.jsx';
 import Card from '../atoms/Card.jsx';
 import QuantityStepper from '../molecules/QuantityStepper.jsx';
 
-// Menu ayam (Makanan/Paket) memakai dialog kustomisasi: bila `onCustomize` diberikan, tombol
-// tambah membukanya (bukan langsung menambah) dan `remainingStock` menampilkan sisa stok ayam.
+// Menu ayam memakai dialog kustomisasi; menu non-ayam dapat menampilkan sisa stok umum.
 export default function MenuCard({
   menu,
   qty = 0,
   isRecommended = false,
   remainingStock = null,
+  remainingGeneralStock = null,
   onUpdateQty,
   onCustomize,
   onDecrement,
 }) {
   const needsCustomization = isChickenMenu(menu) && Boolean(onCustomize);
-  const showStock = isChickenMenu(menu) && remainingStock !== null;
-  const outOfStock = showStock && remainingStock <= 0;
+  const chickenMenu = isChickenMenu(menu);
+  const generalStockMenu = isGeneralStockMenu(menu);
+  const showStock = chickenMenu
+    ? remainingStock !== null
+    : generalStockMenu && remainingGeneralStock !== null;
+  const remaining = chickenMenu ? remainingStock : remainingGeneralStock;
+  const outOfStock = showStock && remaining <= 0;
   const handleAdd = (e) =>
     needsCustomization ? onCustomize(menu, e) : onUpdateQty?.(menu.id, 1);
   const handleRemove = () =>
@@ -51,7 +56,7 @@ export default function MenuCard({
         )}
         {showStock && (
           <p className="text-[11px] text-[#6B5E54] mt-2">
-            Stok ayam tersedia: {remainingStock} potong
+            {chickenMenu ? `Stok ayam tersedia: ${remaining} potong` : `Stok tersedia: ${remaining} porsi`}
           </p>
         )}
       </div>
@@ -66,8 +71,8 @@ export default function MenuCard({
             Habis
           </Badge>
         ) : qty === 0 && outOfStock ? (
-          <Badge tone="rose" size="sm" bordered={false} className="rounded-lg py-1.5">
-            Stok ayam habis
+            <Badge tone="rose" size="sm" bordered={false} className="rounded-lg py-1.5">
+            {chickenMenu ? 'Stok ayam habis' : 'Stok habis'}
           </Badge>
         ) : qty === 0 ? (
           <Button

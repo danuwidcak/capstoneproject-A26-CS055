@@ -5,7 +5,13 @@ import {
   MENU_CATEGORY_FILTERS,
 } from '../constants/domain.js';
 import { authApi, menuApi, orderApi, reportApi } from '../services/api.js';
-import { getMenuRemainingStock, getRemainingPartStock, isChickenMenu } from '../utils/chicken.js';
+import {
+  getGeneralRemainingStock,
+  getMenuRemainingStock,
+  getRemainingPartStock,
+  isChickenMenu,
+  isGeneralStockMenu,
+} from '../utils/chicken.js';
 import { validateTrackCode } from '../utils/validation.js';
 import { EmptyState, FilterPillGroup, PageHeader } from '../components/molecules/index.js';
 import {
@@ -343,6 +349,9 @@ export default function CustomerOrderPage({ onOpenLogin }) {
                     isRecommended={topMenuNames.includes(menu.name)}
                     remainingStock={
                       isChickenMenu(menu) ? getMenuRemainingStock(menu, cartItems) : null
+                    }
+                    remainingGeneralStock={
+                      isGeneralStockMenu(menu) ? getGeneralRemainingStock(menu, cartItems) : null
                     }
                     onUpdateQty={updateQty}
                     onCustomize={openCustomization}

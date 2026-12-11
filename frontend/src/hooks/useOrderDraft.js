@@ -1,5 +1,11 @@
 import { useMemo, useState } from 'react';
-import { getChickenPart, getRemainingPartStock, isChickenMenu } from '../utils/chicken.js';
+import {
+  getChickenPart,
+  getGeneralRemainingStock,
+  getRemainingPartStock,
+  isChickenMenu,
+  isGeneralStockMenu,
+} from '../utils/chicken.js';
 import { calculateOrderTotals } from '../utils/format.js';
 import { validateCustomerOrderInput } from '../utils/validation.js';
 
@@ -82,10 +88,16 @@ export function useOrderDraft(menus = []) {
   );
 
   // Memastikan menambah `delta` porsi tidak melebihi stok ayam yang tersisa. Mengembalikan pesan
-  // error, atau string kosong bila boleh. Menu non-ayam tidak dibatasi stok.
+  // error, atau string kosong bila boleh. Menu makanan non-ayam memakai stok umum.
   function getAddError(menu, options, delta = 1) {
     if (!menu) return '';
     if (!menu.available) return `Menu ${menu.name} sedang tidak tersedia.`;
+    if (isGeneralStockMenu(menu)) {
+      const remaining = getGeneralRemainingStock(menu, cartItems);
+      return remaining < delta
+        ? `Stok menu ${menu.name} hanya tersisa ${remaining}.`
+        : '';
+    }
     if (!isChickenMenu(menu)) return '';
 
     const part = getChickenPart(options?.chickenPart);

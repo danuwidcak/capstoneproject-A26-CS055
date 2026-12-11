@@ -5,7 +5,18 @@ import {
 } from '../constants/domain.js';
 
 export function isChickenMenu(menu) {
+  return (
+    menu?.category === 'Paket' ||
+    (menu?.category === 'Makanan' && /(?:ayam|chicken)/i.test(menu?.name || ''))
+  );
+}
+
+export function isInventoryTrackedMenu(menu) {
   return CHICKEN_MENU_CATEGORIES.includes(menu?.category);
+}
+
+export function isGeneralStockMenu(menu) {
+  return isInventoryTrackedMenu(menu) && !isChickenMenu(menu);
 }
 
 export function getChickenPart(partValue) {
@@ -28,6 +39,7 @@ export function normalizeStockValue(value, label = 'Stok ayam') {
 
 export function normalizeMenuStock(menu) {
   const normalized = { ...menu };
+  normalized.stokUmum = Math.max(0, Number(menu?.stokUmum) || 0);
   for (const field of CHICKEN_STOCK_FIELDS) {
     normalized[field] = Math.max(0, Number(menu?.[field]) || 0);
   }
@@ -53,6 +65,14 @@ export function getMenuRemainingStock(menu, cartItems = []) {
     (sum, part) => sum + getRemainingPartStock(menu, part.value, cartItems),
     0
   );
+}
+
+export function getGeneralRemainingStock(menu, cartItems = []) {
+  const inCart = cartItems.reduce(
+    (sum, item) => sum + (String(item.menuId) === String(menu?.id) ? item.qty : 0),
+    0
+  );
+  return Math.max(0, (Number(menu?.stokUmum) || 0) - inCart);
 }
 
 export function describeOrderOptions(options = {}) {
