@@ -219,6 +219,7 @@ test('orders validate input, create snapshots, and deduct stock', async () => {
   });
   assert.equal(created.response.status, 201);
   assert.match(created.body.code, /^PK-\d{4,6}$/);
+  assert.ok(Number(created.body.code.slice(3)) >= 10001, 'kode pesanan live harus terpisah dari rentang historis PK-1001..PK-9999');
   assert.equal(created.body.totalItems, 5);
   assert.equal(created.body.totalAmount, 55000);
   assert.equal(created.body.items.length, 3);
@@ -339,8 +340,6 @@ test('transaction CSV import preserves details, is idempotent, and reports combi
       .reduce((sum, order) => sum + order.totalAmount, 0),
     14955000
   );
-  parsed.orders.forEach((order) => { order.code = `PK-9${order.code.slice(3)}`; });
-  parsed.items.forEach((item) => { item.code = `PK-9${item.code.slice(3)}`; });
 
   const result = await importTransactions(parsed, pool);
   assert.deepEqual(result, { importedOrders: 608, importedItems: 784 });
@@ -359,7 +358,7 @@ test('transaction CSV import preserves details, is idempotent, and reports combi
             JSON_UNQUOTE(JSON_EXTRACT(oi.options, '$.jenisNasi')) AS rice
      FROM orders o
      INNER JOIN order_items oi ON oi.order_id = o.id
-     WHERE o.code = 'PK-91001'
+     WHERE o.code = 'PK-1001'
      LIMIT 1`
   );
   assert.equal(importedSample.createdAt, '2026-11-02 04:07:18');

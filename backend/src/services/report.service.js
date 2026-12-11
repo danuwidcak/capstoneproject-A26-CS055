@@ -120,7 +120,7 @@ export async function getDashboardAnalytics() {
      FROM orders
      WHERE status <> 'Dibatalkan'
        AND ${dateFilter}
-     GROUP BY HOUR(created_at)
+     GROUP BY HOUR(CONVERT_TZ(created_at, '+00:00', '+07:00'))
      ORDER BY orderCount DESC, hour ASC
      LIMIT 1`
   );
@@ -256,9 +256,9 @@ export async function getDataScienceAnalytics() {
        INNER JOIN orders o ON o.id = oi.order_id
        WHERE o.status <> 'Dibatalkan'
          AND JSON_EXTRACT(oi.options, ?) IS NOT NULL
-       GROUP BY JSON_UNQUOTE(JSON_EXTRACT(oi.options, ?))
+       GROUP BY label
        ORDER BY qty DESC, label ASC`,
-      [path, path, path]
+      [path, path]
     );
     return {
       title,

@@ -192,7 +192,7 @@ export async function createOrder(body) {
       [customerName, notes, totalItems, totalAmount, new Date()]
     );
     newOrderId = String(insertOrder.insertId);
-    const code = `PK-${String(1000 + Number(insertOrder.insertId)).padStart(4, '0')}`;
+    const code = `PK-${String(10000 + Number(insertOrder.insertId)).padStart(5, '0')}`;
     await connection.execute('UPDATE orders SET code = ? WHERE id = ?', [code, newOrderId]);
 
     for (const item of normalizedItems) {
