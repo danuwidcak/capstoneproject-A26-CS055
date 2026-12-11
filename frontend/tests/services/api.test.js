@@ -32,6 +32,7 @@ before(async () => {
   globalThis.sessionStorage = createStorageMock();
   globalThis.localStorage = createStorageMock();
   vite = await createServer({
+    define: { 'import.meta.env.VITE_API_BASE_URL': '""' },
     server: { middlewareMode: true, watch: null },
     optimizeDeps: { noDiscovery: true },
     logLevel: 'silent',
@@ -121,6 +122,13 @@ test('authApi, menuApi, dan orderApi menolak input tidak valid sesuai aturan val
       }),
     /Nama pemesan harus antara 2 hingga 60 karakter/
   );
+});
+
+test('reportApi.getDataScienceAnalytics menyediakan data historis pada mode mock', async () => {
+  const analytics = await reportApi.getDataScienceAnalytics();
+  assert.equal(analytics.metrics.totalOrders, 538);
+  assert.ok(analytics.dailySales.length > 0);
+  assert.ok(Array.isArray(analytics.preferences));
 });
 
 test('menuApi menyimpan dan menormalisasi stok ayam per bagian, serta menolak stok tidak valid', async () => {

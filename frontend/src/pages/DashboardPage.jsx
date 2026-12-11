@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Clock, ReceiptText, TrendingUp, Trophy } from 'lucide-react';
-import { reportApi } from '../services/api.js';
+import { isMockMode, reportApi } from '../services/api.js';
 import { formatRupiah } from '../utils/format.js';
 import Button from '../components/atoms/Button.jsx';
 import { MetricCard, PageHeader } from '../components/molecules/index.js';
@@ -19,20 +19,36 @@ export default function DashboardPage({ initialSummary = null, initialView = 'an
   const [analytics, setAnalytics] = useState(null);
   const [loadingAnalytics, setLoadingAnalytics] = useState(false);
   const [analyticsError, setAnalyticsError] = useState('');
+  const [dataScienceAnalytics, setDataScienceAnalytics] = useState(null);
+  const [loadingDataScienceAnalytics, setLoadingDataScienceAnalytics] = useState(false);
+  const [dataScienceAnalyticsError, setDataScienceAnalyticsError] = useState('');
   const [aiInsight, setAiInsight] = useState(null);
   const [aiError, setAiError] = useState('');
   const [loadingAi, setLoadingAi] = useState(true);
 
-  async function loadAnalytics() {
-    setLoadingAnalytics(true);
+  async function loadAnalytics({ showLoading = true } = {}) {
+    if (showLoading) setLoadingAnalytics(true);
     setAnalyticsError('');
     try {
       setAnalytics(await reportApi.getDashboardAnalytics());
     } catch (err) {
-      setAnalytics(null);
+      if (showLoading) setAnalytics(null);
       setAnalyticsError(err.message || 'Analisis penjualan gagal dimuat.');
     } finally {
-      setLoadingAnalytics(false);
+      if (showLoading) setLoadingAnalytics(false);
+    }
+  }
+
+  async function loadDataScienceAnalytics({ showLoading = true } = {}) {
+    if (showLoading) setLoadingDataScienceAnalytics(true);
+    setDataScienceAnalyticsError('');
+    try {
+      setDataScienceAnalytics(await reportApi.getDataScienceAnalytics());
+    } catch (err) {
+      if (showLoading) setDataScienceAnalytics(null);
+      setDataScienceAnalyticsError(err.message || 'Analitik Data Science gagal dimuat.');
+    } finally {
+      if (showLoading) setLoadingDataScienceAnalytics(false);
     }
   }
 
@@ -72,7 +88,24 @@ export default function DashboardPage({ initialSummary = null, initialView = 'an
   }, [initialSummary]);
 
   useEffect(() => {
-    if (activeView === 'analytics' && !analytics && !loadingAnalytics) loadAnalytics();
+    if (activeView === 'analytics') {
+      if (!analytics && !loadingAnalytics) loadAnalytics();
+      if (!dataScienceAnalytics) loadDataScienceAnalytics();
+    }
+  }, [activeView]);
+
+  useEffect(() => {
+    if (activeView !== 'analytics') return undefined;
+    const refreshAnalytics = () => {
+      void loadAnalytics({ showLoading: false });
+      void loadDataScienceAnalytics({ showLoading: false });
+    };
+    const intervalId = window.setInterval(refreshAnalytics, 30_000);
+    window.addEventListener('focus', refreshAnalytics);
+    return () => {
+      window.clearInterval(intervalId);
+      window.removeEventListener('focus', refreshAnalytics);
+    };
   }, [activeView]);
 
   return (
@@ -81,6 +114,13 @@ export default function DashboardPage({ initialSummary = null, initialView = 'an
         title="Dashboard"
         subtitle="Pantau operasional harian dan analisis performa bisnis dalam satu tempat."
       />
+
+      {isMockMode && (
+        <div role="status" className="rounded-lg border border-amber-300 bg-amber-50 p-4 text-sm text-amber-950">
+          Dashboard berjalan dalam mode demo: transaksi hanya tersimpan di browser dan tidak masuk ke database.
+          Atur <code>VITE_API_BASE_URL=http://localhost:3000/api</code> di <code>frontend/.env</code>, lalu mulai ulang Vite.
+        </div>
+      )}
 
       <div role="tablist" aria-label="Jenis dashboard" className="flex flex-wrap gap-2">
         <Button
@@ -107,6 +147,10 @@ export default function DashboardPage({ initialSummary = null, initialView = 'an
           loading={loadingAnalytics}
           error={analyticsError}
           onRetry={loadAnalytics}
+          dataScienceData={dataScienceAnalytics}
+          loadingDataScience={loadingDataScienceAnalytics}
+          dataScienceError={dataScienceAnalyticsError}
+          onRetryDataScience={loadDataScienceAnalytics}
         />
       ) : loadingSummary ? (
         <p role="status" className="text-sm text-[#6B5E54]">Memuat ringkasan penjualan...</p>

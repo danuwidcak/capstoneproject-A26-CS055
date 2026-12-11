@@ -62,7 +62,7 @@ async function fetchOrders({ id = null, code = null } = {}) {
     itemsByOrder.get(orderId)?.push(normalized);
   }
 
-  return rows.map((row) => ({
+  const orders = rows.map((row) => ({
     id: String(row.id),
     code: row.code,
     customerName: row.customer_name,
@@ -73,6 +73,7 @@ async function fetchOrders({ id = null, code = null } = {}) {
     totalItems: Number(row.total_items),
     totalAmount: Number(row.total_amount),
   }));
+  return id !== null || code !== null ? orders[0] : orders;
 }
 
 export async function listOrders() {

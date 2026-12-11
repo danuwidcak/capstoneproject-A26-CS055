@@ -1,0 +1,785 @@
+kode_pesanan,id_pesanan,waktu_wib,tanggal_wib,jam_wib,hari,status,dihitung_sebagai_penjualan,menu_id,menu_name,kategori,harga,qty,subtotal,bagian_ayam,jenis_nasi,sambal,total_pesanan,customer_name
+PK-1001,1,2026-11-02 11:07:18,2026-11-02,11,Senin,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,sayap,putih,ijo,15000,Pelanggan 102
+PK-1002,2,2026-11-02 12:22:59,2026-11-02,12,Senin,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,dada,putih,bawang,45000,Pelanggan 121
+PK-1002,2,2026-11-02 12:22:59,2026-11-02,12,Senin,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,daun-jeruk,bawang,45000,Pelanggan 121
+PK-1003,3,2026-11-02 12:29:09,2026-11-02,12,Senin,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,paha-bawah,daun-jeruk,ijo,30000,Pelanggan 103
+PK-1004,4,2026-11-02 12:47:32,2026-11-02,12,Senin,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 009
+PK-1005,5,2026-11-02 13:28:15,2026-11-02,13,Senin,Dibatalkan,tidak,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,dada,putih,ijo,30000,Pelanggan 128
+PK-1006,6,2026-11-02 13:41:55,2026-11-02,13,Senin,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,2,34000,dada,daun-jeruk,bawang,34000,Pelanggan 132
+PK-1007,7,2026-11-02 13:49:49,2026-11-02,13,Senin,Dibatalkan,tidak,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,daun-jeruk,ijo,15000,Pelanggan 050
+PK-1008,8,2026-11-02 14:57:38,2026-11-02,14,Senin,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,ijo,30000,Pelanggan 092
+PK-1008,8,2026-11-02 14:57:38,2026-11-02,14,Senin,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-bawah,daun-jeruk,ijo,30000,Pelanggan 092
+PK-1009,9,2026-11-02 15:01:54,2026-11-02,15,Senin,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,paha-bawah,daun-jeruk,ijo,30000,Pelanggan 034
+PK-1010,10,2026-11-02 19:00:52,2026-11-02,19,Senin,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-atas,daun-jeruk,ijo,15000,Pelanggan 106
+PK-1011,11,2026-11-02 19:05:35,2026-11-02,19,Senin,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,putih,bawang,15000,Pelanggan 007
+PK-1012,12,2026-11-02 19:29:27,2026-11-02,19,Senin,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 134
+PK-1013,13,2026-11-02 19:50:36,2026-11-02,19,Senin,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 049
+PK-1013,13,2026-11-02 19:50:36,2026-11-02,19,Senin,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-atas,putih,ijo,30000,Pelanggan 049
+PK-1014,14,2026-11-02 19:51:32,2026-11-02,19,Senin,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,2,30000,,daun-jeruk,ijo,30000,Pelanggan 121
+PK-1015,15,2026-11-02 19:57:00,2026-11-02,19,Senin,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,daun-jeruk,bawang,15000,Pelanggan 078
+PK-1016,16,2026-11-02 21:43:20,2026-11-02,21,Senin,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,daun-jeruk,ijo,30000,Pelanggan 048
+PK-1016,16,2026-11-02 21:43:20,2026-11-02,21,Senin,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,ijo,30000,Pelanggan 048
+PK-1017,17,2026-11-03 11:48:22,2026-11-03,11,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,daun-jeruk,bawang,15000,Pelanggan 061
+PK-1018,18,2026-11-03 12:17:37,2026-11-03,12,Selasa,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,3,45000,sayap,putih,bawang,45000,Pelanggan 010
+PK-1019,19,2026-11-03 12:18:29,2026-11-03,12,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,daun-jeruk,ijo,15000,Pelanggan 065
+PK-1020,20,2026-11-03 12:22:35,2026-11-03,12,Selasa,Dibatalkan,tidak,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,dada,putih,ijo,30000,Pelanggan 032
+PK-1021,21,2026-11-03 13:11:01,2026-11-03,13,Selasa,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-bawah,putih,bawang,15000,Pelanggan 032
+PK-1022,22,2026-11-03 13:30:28,2026-11-03,13,Selasa,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,3,45000,dada,putih,bawang,45000,Pelanggan 108
+PK-1023,23,2026-11-03 13:50:17,2026-11-03,13,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,sayap,putih,bawang,15000,Pelanggan 059
+PK-1024,24,2026-11-03 13:54:32,2026-11-03,13,Selasa,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,2,30000,,daun-jeruk,bawang,45000,Pelanggan 103
+PK-1024,24,2026-11-03 13:54:32,2026-11-03,13,Selasa,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,45000,Pelanggan 103
+PK-1025,25,2026-11-03 15:14:24,2026-11-03,15,Selasa,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,3,45000,,putih,bawang,45000,Pelanggan 103
+PK-1026,26,2026-11-03 15:59:20,2026-11-03,15,Selasa,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,3,45000,dada,putih,bawang,75000,Pelanggan 082
+PK-1026,26,2026-11-03 15:59:20,2026-11-03,15,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,paha-atas,daun-jeruk,bawang,75000,Pelanggan 082
+PK-1027,27,2026-11-03 18:14:00,2026-11-03,18,Selasa,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,paha-bawah,daun-jeruk,ijo,17000,Pelanggan 103
+PK-1028,28,2026-11-03 18:27:10,2026-11-03,18,Selasa,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 122
+PK-1029,29,2026-11-03 18:36:18,2026-11-03,18,Selasa,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 134
+PK-1030,30,2026-11-03 18:41:40,2026-11-03,18,Selasa,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 005
+PK-1031,31,2026-11-03 19:35:48,2026-11-03,19,Selasa,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 041
+PK-1032,32,2026-11-03 20:08:06,2026-11-03,20,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,ijo,15000,Pelanggan 075
+PK-1033,33,2026-11-03 20:13:07,2026-11-03,20,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,ijo,15000,Pelanggan 092
+PK-1034,34,2026-11-03 21:41:21,2026-11-03,21,Selasa,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,3,51000,dada,putih,bawang,51000,Pelanggan 030
+PK-1035,35,2026-11-04 9:24:16,2026-11-04,9,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,dada,putih,ijo,47000,Pelanggan 006
+PK-1035,35,2026-11-04 9:24:16,2026-11-04,9,Rabu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,putih,bawang,47000,Pelanggan 006
+PK-1036,36,2026-11-04 9:35:33,2026-11-04,9,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-atas,putih,ijo,15000,Pelanggan 140
+PK-1037,37,2026-11-04 11:28:24,2026-11-04,11,Rabu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,2,30000,,putih,bawang,30000,Pelanggan 145
+PK-1038,38,2026-11-04 11:51:31,2026-11-04,11,Rabu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 149
+PK-1039,39,2026-11-04 12:13:34,2026-11-04,12,Rabu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-bawah,putih,bawang,45000,Pelanggan 071
+PK-1039,39,2026-11-04 12:13:34,2026-11-04,12,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,dada,putih,bawang,45000,Pelanggan 071
+PK-1040,40,2026-11-04 12:14:55,2026-11-04,12,Rabu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-bawah,daun-jeruk,bawang,15000,Pelanggan 053
+PK-1041,41,2026-11-04 12:27:32,2026-11-04,12,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-atas,daun-jeruk,bawang,30000,Pelanggan 121
+PK-1041,41,2026-11-04 12:27:32,2026-11-04,12,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,daun-jeruk,ijo,30000,Pelanggan 121
+PK-1042,42,2026-11-04 12:31:06,2026-11-04,12,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,sayap,daun-jeruk,ijo,30000,Pelanggan 071
+PK-1042,42,2026-11-04 12:31:06,2026-11-04,12,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-bawah,putih,ijo,30000,Pelanggan 071
+PK-1043,43,2026-11-04 12:43:52,2026-11-04,12,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-atas,daun-jeruk,ijo,15000,Pelanggan 137
+PK-1044,44,2026-11-04 13:15:08,2026-11-04,13,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 047
+PK-1045,45,2026-11-04 13:22:05,2026-11-04,13,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,daun-jeruk,bawang,15000,Pelanggan 055
+PK-1046,46,2026-11-04 13:24:13,2026-11-04,13,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,sayap,daun-jeruk,bawang,15000,Pelanggan 144
+PK-1047,47,2026-11-04 13:36:42,2026-11-04,13,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 040
+PK-1048,48,2026-11-04 18:22:30,2026-11-04,18,Rabu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 046
+PK-1049,49,2026-11-04 18:53:23,2026-11-04,18,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,daun-jeruk,ijo,15000,Pelanggan 140
+PK-1050,50,2026-11-04 18:55:39,2026-11-04,18,Rabu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,30000,Pelanggan 003
+PK-1050,50,2026-11-04 18:55:39,2026-11-04,18,Rabu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,daun-jeruk,ijo,30000,Pelanggan 003
+PK-1051,51,2026-11-04 19:17:21,2026-11-04,19,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,dada,daun-jeruk,bawang,30000,Pelanggan 131
+PK-1052,52,2026-11-04 19:25:20,2026-11-04,19,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,paha-bawah,daun-jeruk,bawang,60000,Pelanggan 062
+PK-1052,52,2026-11-04 19:25:20,2026-11-04,19,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,dada,daun-jeruk,bawang,60000,Pelanggan 062
+PK-1053,53,2026-11-04 19:48:42,2026-11-04,19,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,3,45000,dada,putih,ijo,45000,Pelanggan 113
+PK-1054,54,2026-11-04 19:48:50,2026-11-04,19,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,sayap,putih,ijo,30000,Pelanggan 041
+PK-1055,55,2026-11-04 19:58:57,2026-11-04,19,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,3,45000,paha-atas,putih,ijo,45000,Pelanggan 069
+PK-1056,56,2026-11-05 9:24:51,2026-11-05,9,Kamis,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,paha-atas,putih,bawang,30000,Pelanggan 120
+PK-1057,57,2026-11-05 9:29:29,2026-11-05,9,Kamis,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,dada,putih,bawang,30000,Pelanggan 122
+PK-1058,58,2026-11-05 11:04:33,2026-11-05,11,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,3,45000,dada,putih,bawang,75000,Pelanggan 095
+PK-1058,58,2026-11-05 11:04:33,2026-11-05,11,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,ijo,75000,Pelanggan 095
+PK-1058,58,2026-11-05 11:04:33,2026-11-05,11,Kamis,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,sayap,daun-jeruk,bawang,75000,Pelanggan 095
+PK-1059,59,2026-11-05 11:06:25,2026-11-05,11,Kamis,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-atas,daun-jeruk,ijo,15000,Pelanggan 063
+PK-1060,60,2026-11-05 11:09:57,2026-11-05,11,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,ijo,30000,Pelanggan 092
+PK-1060,60,2026-11-05 11:09:57,2026-11-05,11,Kamis,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,putih,bawang,30000,Pelanggan 092
+PK-1061,61,2026-11-05 11:18:12,2026-11-05,11,Kamis,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,15000,Pelanggan 145
+PK-1062,62,2026-11-05 11:47:04,2026-11-05,11,Kamis,Dibatalkan,tidak,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,dada,daun-jeruk,ijo,30000,Pelanggan 124
+PK-1063,63,2026-11-05 12:33:29,2026-11-05,12,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 140
+PK-1064,64,2026-11-05 12:35:14,2026-11-05,12,Kamis,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 004
+PK-1065,65,2026-11-05 13:52:33,2026-11-05,13,Kamis,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 044
+PK-1066,66,2026-11-05 13:55:16,2026-11-05,13,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,paha-bawah,putih,bawang,60000,Pelanggan 036
+PK-1066,66,2026-11-05 13:55:16,2026-11-05,13,Kamis,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,dada,daun-jeruk,bawang,60000,Pelanggan 036
+PK-1067,67,2026-11-05 15:00:26,2026-11-05,15,Kamis,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,3,45000,,daun-jeruk,bawang,45000,Pelanggan 094
+PK-1068,68,2026-11-05 15:18:02,2026-11-05,15,Kamis,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-atas,putih,ijo,30000,Pelanggan 148
+PK-1068,68,2026-11-05 15:18:02,2026-11-05,15,Kamis,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,ijo,30000,Pelanggan 148
+PK-1069,69,2026-11-05 16:31:08,2026-11-05,16,Kamis,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-bawah,putih,ijo,15000,Pelanggan 063
+PK-1070,70,2026-11-05 18:59:44,2026-11-05,18,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,3,45000,paha-bawah,putih,bawang,60000,Pelanggan 098
+PK-1070,70,2026-11-05 18:59:44,2026-11-05,18,Kamis,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,sayap,putih,bawang,60000,Pelanggan 098
+PK-1071,71,2026-11-05 19:48:16,2026-11-05,19,Kamis,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-bawah,putih,bawang,15000,Pelanggan 114
+PK-1072,72,2026-11-05 20:29:39,2026-11-05,20,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,dada,putih,bawang,45000,Pelanggan 104
+PK-1072,72,2026-11-05 20:29:39,2026-11-05,20,Kamis,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,daun-jeruk,ijo,45000,Pelanggan 104
+PK-1073,73,2026-11-05 21:24:38,2026-11-05,21,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,ijo,15000,Pelanggan 078
+PK-1074,74,2026-11-06 8:06:15,2026-11-06,8,Jumat,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 026
+PK-1075,75,2026-11-06 8:47:39,2026-11-06,8,Jumat,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,3,45000,,putih,bawang,60000,Pelanggan 041
+PK-1075,75,2026-11-06 8:47:39,2026-11-06,8,Jumat,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,daun-jeruk,ijo,60000,Pelanggan 041
+PK-1076,76,2026-11-06 12:24:39,2026-11-06,12,Jumat,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 028
+PK-1077,77,2026-11-06 12:27:32,2026-11-06,12,Jumat,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,dada,putih,bawang,60000,Pelanggan 034
+PK-1077,77,2026-11-06 12:27:32,2026-11-06,12,Jumat,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,paha-atas,daun-jeruk,bawang,60000,Pelanggan 034
+PK-1078,78,2026-11-06 12:39:25,2026-11-06,12,Jumat,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 028
+PK-1078,78,2026-11-06 12:39:25,2026-11-06,12,Jumat,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,bawang,30000,Pelanggan 028
+PK-1079,79,2026-11-06 12:54:27,2026-11-06,12,Jumat,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,putih,ijo,15000,Pelanggan 094
+PK-1080,80,2026-11-06 13:24:22,2026-11-06,13,Jumat,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-bawah,putih,bawang,15000,Pelanggan 060
+PK-1081,81,2026-11-06 13:39:52,2026-11-06,13,Jumat,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 067
+PK-1082,82,2026-11-06 14:11:32,2026-11-06,14,Jumat,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 051
+PK-1083,83,2026-11-06 15:22:55,2026-11-06,15,Jumat,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,paha-bawah,daun-jeruk,bawang,30000,Pelanggan 097
+PK-1084,84,2026-11-06 15:51:42,2026-11-06,15,Jumat,Dibatalkan,tidak,m4,Nasi Chicken Katsu,Makanan,15000,3,45000,sayap,putih,bawang,60000,Pelanggan 003
+PK-1084,84,2026-11-06 15:51:42,2026-11-06,15,Jumat,Dibatalkan,tidak,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-bawah,daun-jeruk,ijo,60000,Pelanggan 003
+PK-1085,85,2026-11-06 15:59:11,2026-11-06,15,Jumat,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,ijo,15000,Pelanggan 092
+PK-1086,86,2026-11-06 16:53:22,2026-11-06,16,Jumat,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,dada,daun-jeruk,ijo,60000,Pelanggan 139
+PK-1086,86,2026-11-06 16:53:22,2026-11-06,16,Jumat,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,daun-jeruk,ijo,60000,Pelanggan 139
+PK-1086,86,2026-11-06 16:53:22,2026-11-06,16,Jumat,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,ijo,60000,Pelanggan 139
+PK-1087,87,2026-11-06 16:54:51,2026-11-06,16,Jumat,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,ijo,30000,Pelanggan 100
+PK-1087,87,2026-11-06 16:54:51,2026-11-06,16,Jumat,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,daun-jeruk,ijo,30000,Pelanggan 100
+PK-1088,88,2026-11-06 18:28:24,2026-11-06,18,Jumat,Dibatalkan,tidak,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-atas,putih,ijo,15000,Pelanggan 113
+PK-1089,89,2026-11-06 18:39:19,2026-11-06,18,Jumat,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,bawang,30000,Pelanggan 074
+PK-1089,89,2026-11-06 18:39:19,2026-11-06,18,Jumat,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-atas,putih,ijo,30000,Pelanggan 074
+PK-1090,90,2026-11-06 19:14:44,2026-11-06,19,Jumat,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,putih,ijo,45000,Pelanggan 093
+PK-1090,90,2026-11-06 19:14:44,2026-11-06,19,Jumat,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,dada,daun-jeruk,bawang,45000,Pelanggan 093
+PK-1091,91,2026-11-06 20:14:00,2026-11-06,20,Jumat,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,paha-atas,putih,bawang,17000,Pelanggan 138
+PK-1092,92,2026-11-06 20:32:21,2026-11-06,20,Jumat,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,daun-jeruk,ijo,30000,Pelanggan 049
+PK-1092,92,2026-11-06 20:32:21,2026-11-06,20,Jumat,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,ijo,30000,Pelanggan 049
+PK-1093,93,2026-11-06 20:56:53,2026-11-06,20,Jumat,Dibatalkan,tidak,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,paha-bawah,putih,bawang,30000,Pelanggan 143
+PK-1094,94,2026-11-07 8:01:20,2026-11-07,8,Sabtu,Dibatalkan,tidak,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,daun-jeruk,bawang,49000,Pelanggan 054
+PK-1094,94,2026-11-07 8:01:20,2026-11-07,8,Sabtu,Dibatalkan,tidak,m5,Nasi Ayam Bumbu Madura,Makanan,17000,2,34000,paha-bawah,putih,bawang,49000,Pelanggan 054
+PK-1095,95,2026-11-07 8:27:29,2026-11-07,8,Sabtu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,daun-jeruk,bawang,51000,Pelanggan 111
+PK-1095,95,2026-11-07 8:27:29,2026-11-07,8,Sabtu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,2,34000,dada,putih,bawang,51000,Pelanggan 111
+PK-1096,96,2026-11-07 11:18:48,2026-11-07,11,Sabtu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,daun-jeruk,ijo,15000,Pelanggan 147
+PK-1097,97,2026-11-07 11:40:41,2026-11-07,11,Sabtu,Dibatalkan,tidak,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,daun-jeruk,ijo,15000,Pelanggan 023
+PK-1098,98,2026-11-07 12:03:40,2026-11-07,12,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,daun-jeruk,ijo,15000,Pelanggan 117
+PK-1099,99,2026-11-07 12:08:37,2026-11-07,12,Sabtu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,30000,Pelanggan 092
+PK-1099,99,2026-11-07 12:08:37,2026-11-07,12,Sabtu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,30000,Pelanggan 092
+PK-1100,100,2026-11-07 12:09:17,2026-11-07,12,Sabtu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,paha-atas,putih,bawang,30000,Pelanggan 018
+PK-1101,101,2026-11-07 12:13:07,2026-11-07,12,Sabtu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,daun-jeruk,ijo,15000,Pelanggan 122
+PK-1102,102,2026-11-07 12:20:18,2026-11-07,12,Sabtu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,dada,putih,ijo,60000,Pelanggan 058
+PK-1102,102,2026-11-07 12:20:18,2026-11-07,12,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,dada,putih,bawang,60000,Pelanggan 058
+PK-1103,103,2026-11-07 12:33:53,2026-11-07,12,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,daun-jeruk,ijo,15000,Pelanggan 020
+PK-1104,104,2026-11-07 12:34:47,2026-11-07,12,Sabtu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,sayap,daun-jeruk,bawang,15000,Pelanggan 002
+PK-1105,105,2026-11-07 12:41:12,2026-11-07,12,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,putih,ijo,30000,Pelanggan 040
+PK-1105,105,2026-11-07 12:41:12,2026-11-07,12,Sabtu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-atas,putih,ijo,30000,Pelanggan 040
+PK-1106,106,2026-11-07 12:43:52,2026-11-07,12,Sabtu,Dibatalkan,tidak,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,sayap,putih,ijo,15000,Pelanggan 025
+PK-1107,107,2026-11-07 13:06:13,2026-11-07,13,Sabtu,Dibatalkan,tidak,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,45000,Pelanggan 114
+PK-1107,107,2026-11-07 13:06:13,2026-11-07,13,Sabtu,Dibatalkan,tidak,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,ijo,45000,Pelanggan 114
+PK-1107,107,2026-11-07 13:06:13,2026-11-07,13,Sabtu,Dibatalkan,tidak,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,putih,bawang,45000,Pelanggan 114
+PK-1108,108,2026-11-07 13:53:20,2026-11-07,13,Sabtu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,daun-jeruk,bawang,30000,Pelanggan 116
+PK-1108,108,2026-11-07 13:53:20,2026-11-07,13,Sabtu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 116
+PK-1109,109,2026-11-07 13:58:08,2026-11-07,13,Sabtu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,15000,Pelanggan 074
+PK-1110,110,2026-11-07 13:58:53,2026-11-07,13,Sabtu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 049
+PK-1111,111,2026-11-07 16:51:25,2026-11-07,16,Sabtu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,2,34000,dada,putih,bawang,34000,Pelanggan 150
+PK-1112,112,2026-11-07 18:22:53,2026-11-07,18,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 140
+PK-1113,113,2026-11-07 19:12:34,2026-11-07,19,Sabtu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,3,45000,paha-bawah,putih,bawang,45000,Pelanggan 082
+PK-1114,114,2026-11-07 19:36:29,2026-11-07,19,Sabtu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,daun-jeruk,bawang,15000,Pelanggan 121
+PK-1115,115,2026-11-07 19:40:58,2026-11-07,19,Sabtu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,ijo,15000,Pelanggan 042
+PK-1116,116,2026-11-07 19:59:43,2026-11-07,19,Sabtu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,3,51000,dada,putih,ijo,51000,Pelanggan 045
+PK-1117,117,2026-11-08 8:52:06,2026-11-08,8,Minggu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,daun-jeruk,ijo,45000,Pelanggan 019
+PK-1117,117,2026-11-08 8:52:06,2026-11-08,8,Minggu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,dada,putih,ijo,45000,Pelanggan 019
+PK-1118,118,2026-11-08 9:19:50,2026-11-08,9,Minggu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,15000,Pelanggan 085
+PK-1119,119,2026-11-08 9:34:33,2026-11-08,9,Minggu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,putih,ijo,15000,Pelanggan 094
+PK-1120,120,2026-11-08 11:12:33,2026-11-08,11,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,sayap,daun-jeruk,bawang,60000,Pelanggan 001
+PK-1120,120,2026-11-08 11:12:33,2026-11-08,11,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,ijo,60000,Pelanggan 001
+PK-1120,120,2026-11-08 11:12:33,2026-11-08,11,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,ijo,60000,Pelanggan 001
+PK-1121,121,2026-11-08 12:03:56,2026-11-08,12,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,sayap,daun-jeruk,ijo,15000,Pelanggan 074
+PK-1122,122,2026-11-08 12:07:29,2026-11-08,12,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,daun-jeruk,bawang,30000,Pelanggan 134
+PK-1122,122,2026-11-08 12:07:29,2026-11-08,12,Minggu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-bawah,putih,bawang,30000,Pelanggan 134
+PK-1123,123,2026-11-08 12:08:13,2026-11-08,12,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,paha-bawah,putih,bawang,45000,Pelanggan 074
+PK-1123,123,2026-11-08 12:08:13,2026-11-08,12,Minggu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,putih,bawang,45000,Pelanggan 074
+PK-1124,124,2026-11-08 12:18:49,2026-11-08,12,Minggu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,putih,ijo,15000,Pelanggan 126
+PK-1125,125,2026-11-08 12:24:37,2026-11-08,12,Minggu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,daun-jeruk,ijo,30000,Pelanggan 094
+PK-1125,125,2026-11-08 12:24:37,2026-11-08,12,Minggu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 094
+PK-1126,126,2026-11-08 12:51:13,2026-11-08,12,Minggu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,daun-jeruk,bawang,30000,Pelanggan 103
+PK-1126,126,2026-11-08 12:51:13,2026-11-08,12,Minggu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,daun-jeruk,ijo,30000,Pelanggan 103
+PK-1127,127,2026-11-08 12:54:57,2026-11-08,12,Minggu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,ijo,15000,Pelanggan 044
+PK-1128,128,2026-11-08 13:08:06,2026-11-08,13,Minggu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 043
+PK-1129,129,2026-11-08 13:14:29,2026-11-08,13,Minggu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-atas,putih,bawang,15000,Pelanggan 079
+PK-1130,130,2026-11-08 13:18:08,2026-11-08,13,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,ijo,15000,Pelanggan 100
+PK-1131,131,2026-11-08 13:27:46,2026-11-08,13,Minggu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-bawah,putih,bawang,15000,Pelanggan 128
+PK-1132,132,2026-11-08 13:37:25,2026-11-08,13,Minggu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,paha-atas,putih,bawang,30000,Pelanggan 114
+PK-1133,133,2026-11-08 13:40:09,2026-11-08,13,Minggu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,3,45000,sayap,putih,bawang,45000,Pelanggan 128
+PK-1134,134,2026-11-08 15:09:40,2026-11-08,15,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,daun-jeruk,ijo,45000,Pelanggan 080
+PK-1134,134,2026-11-08 15:09:40,2026-11-08,15,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,sayap,putih,ijo,45000,Pelanggan 080
+PK-1135,135,2026-11-08 17:03:29,2026-11-08,17,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,putih,ijo,30000,Pelanggan 054
+PK-1135,135,2026-11-08 17:03:29,2026-11-08,17,Minggu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,daun-jeruk,bawang,30000,Pelanggan 054
+PK-1136,136,2026-11-08 18:50:56,2026-11-08,18,Minggu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 075
+PK-1137,137,2026-11-08 19:13:16,2026-11-08,19,Minggu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,ijo,32000,Pelanggan 102
+PK-1137,137,2026-11-08 19:13:16,2026-11-08,19,Minggu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,sayap,putih,bawang,32000,Pelanggan 102
+PK-1138,138,2026-11-08 19:25:44,2026-11-08,19,Minggu,Dibatalkan,tidak,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,dada,putih,bawang,30000,Pelanggan 145
+PK-1139,139,2026-11-08 19:38:49,2026-11-08,19,Minggu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,15000,Pelanggan 093
+PK-1140,140,2026-11-08 20:25:40,2026-11-08,20,Minggu,Dibatalkan,tidak,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,daun-jeruk,ijo,15000,Pelanggan 047
+PK-1141,141,2026-11-08 20:28:00,2026-11-08,20,Minggu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,sayap,putih,bawang,15000,Pelanggan 084
+PK-1142,142,2026-11-08 20:40:44,2026-11-08,20,Minggu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,dada,putih,ijo,60000,Pelanggan 093
+PK-1142,142,2026-11-08 20:40:44,2026-11-08,20,Minggu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,dada,putih,ijo,60000,Pelanggan 093
+PK-1143,143,2026-11-08 21:33:52,2026-11-08,21,Minggu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,dada,putih,bawang,30000,Pelanggan 073
+PK-1144,144,2026-11-09 8:04:03,2026-11-09,8,Senin,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,sayap,daun-jeruk,bawang,30000,Pelanggan 016
+PK-1145,145,2026-11-09 12:04:51,2026-11-09,12,Senin,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,ijo,30000,Pelanggan 084
+PK-1145,145,2026-11-09 12:04:51,2026-11-09,12,Senin,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,ijo,30000,Pelanggan 084
+PK-1146,146,2026-11-09 12:06:22,2026-11-09,12,Senin,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,bawang,15000,Pelanggan 012
+PK-1147,147,2026-11-09 12:16:19,2026-11-09,12,Senin,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,sayap,daun-jeruk,bawang,15000,Pelanggan 083
+PK-1148,148,2026-11-09 13:27:48,2026-11-09,13,Senin,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,ijo,15000,Pelanggan 030
+PK-1149,149,2026-11-09 13:40:08,2026-11-09,13,Senin,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,2,34000,dada,putih,bawang,34000,Pelanggan 096
+PK-1150,150,2026-11-09 13:54:47,2026-11-09,13,Senin,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,sayap,putih,ijo,30000,Pelanggan 079
+PK-1151,151,2026-11-09 13:58:53,2026-11-09,13,Senin,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,3,45000,dada,putih,ijo,45000,Pelanggan 114
+PK-1152,152,2026-11-09 16:47:42,2026-11-09,16,Senin,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 070
+PK-1153,153,2026-11-09 16:53:41,2026-11-09,16,Senin,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,paha-atas,putih,ijo,17000,Pelanggan 081
+PK-1154,154,2026-11-09 18:35:45,2026-11-09,18,Senin,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,paha-atas,daun-jeruk,bawang,17000,Pelanggan 029
+PK-1155,155,2026-11-09 18:40:19,2026-11-09,18,Senin,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,daun-jeruk,bawang,15000,Pelanggan 103
+PK-1156,156,2026-11-09 18:42:10,2026-11-09,18,Senin,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,putih,bawang,17000,Pelanggan 100
+PK-1157,157,2026-11-09 19:02:16,2026-11-09,19,Senin,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,3,45000,paha-atas,putih,bawang,45000,Pelanggan 086
+PK-1158,158,2026-11-09 19:30:12,2026-11-09,19,Senin,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,3,45000,,daun-jeruk,ijo,45000,Pelanggan 114
+PK-1159,159,2026-11-09 20:26:04,2026-11-09,20,Senin,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,sayap,daun-jeruk,ijo,15000,Pelanggan 125
+PK-1160,160,2026-11-09 21:32:46,2026-11-09,21,Senin,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-bawah,putih,ijo,15000,Pelanggan 089
+PK-1161,161,2026-11-10 8:13:49,2026-11-10,8,Selasa,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,paha-bawah,putih,bawang,17000,Pelanggan 049
+PK-1162,162,2026-11-10 11:25:57,2026-11-10,11,Selasa,Dibatalkan,tidak,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-bawah,daun-jeruk,bawang,15000,Pelanggan 084
+PK-1163,163,2026-11-10 11:28:10,2026-11-10,11,Selasa,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,sayap,daun-jeruk,ijo,15000,Pelanggan 079
+PK-1164,164,2026-11-10 11:47:23,2026-11-10,11,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,ijo,15000,Pelanggan 125
+PK-1165,165,2026-11-10 12:02:20,2026-11-10,12,Selasa,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-bawah,daun-jeruk,bawang,15000,Pelanggan 107
+PK-1166,166,2026-11-10 12:08:00,2026-11-10,12,Selasa,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,3,45000,paha-atas,daun-jeruk,ijo,45000,Pelanggan 148
+PK-1167,167,2026-11-10 12:26:40,2026-11-10,12,Selasa,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,dada,putih,bawang,30000,Pelanggan 075
+PK-1168,168,2026-11-10 12:28:16,2026-11-10,12,Selasa,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-bawah,putih,ijo,15000,Pelanggan 007
+PK-1169,169,2026-11-10 12:41:33,2026-11-10,12,Selasa,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-bawah,putih,ijo,15000,Pelanggan 047
+PK-1170,170,2026-11-10 12:44:19,2026-11-10,12,Selasa,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,daun-jeruk,ijo,17000,Pelanggan 020
+PK-1171,171,2026-11-10 12:45:51,2026-11-10,12,Selasa,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,2,30000,,daun-jeruk,bawang,30000,Pelanggan 040
+PK-1172,172,2026-11-10 12:49:15,2026-11-10,12,Selasa,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,2,30000,,putih,bawang,45000,Pelanggan 073
+PK-1172,172,2026-11-10 12:49:15,2026-11-10,12,Selasa,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,45000,Pelanggan 073
+PK-1173,173,2026-11-10 12:52:31,2026-11-10,12,Selasa,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,dada,putih,bawang,30000,Pelanggan 131
+PK-1174,174,2026-11-10 12:56:33,2026-11-10,12,Selasa,Dibatalkan,tidak,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,ijo,15000,Pelanggan 046
+PK-1175,175,2026-11-10 13:05:01,2026-11-10,13,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,ijo,30000,Pelanggan 129
+PK-1175,175,2026-11-10 13:05:01,2026-11-10,13,Selasa,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,putih,bawang,30000,Pelanggan 129
+PK-1176,176,2026-11-10 13:31:32,2026-11-10,13,Selasa,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-bawah,daun-jeruk,bawang,15000,Pelanggan 033
+PK-1177,177,2026-11-10 13:47:48,2026-11-10,13,Selasa,Dibatalkan,tidak,m6,Nasi Dori Katsu,Makanan,15000,2,30000,,daun-jeruk,bawang,30000,Pelanggan 049
+PK-1178,178,2026-11-10 13:56:42,2026-11-10,13,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,bawang,15000,Pelanggan 090
+PK-1179,179,2026-11-10 19:31:03,2026-11-10,19,Selasa,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,2,34000,dada,putih,ijo,34000,Pelanggan 139
+PK-1180,180,2026-11-11 11:36:03,2026-11-11,11,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-bawah,putih,ijo,45000,Pelanggan 092
+PK-1180,180,2026-11-11 11:36:03,2026-11-11,11,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,dada,putih,bawang,45000,Pelanggan 092
+PK-1181,181,2026-11-11 12:05:40,2026-11-11,12,Rabu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,paha-bawah,daun-jeruk,bawang,17000,Pelanggan 139
+PK-1182,182,2026-11-11 12:17:52,2026-11-11,12,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,paha-bawah,daun-jeruk,ijo,45000,Pelanggan 100
+PK-1182,182,2026-11-11 12:17:52,2026-11-11,12,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,putih,bawang,45000,Pelanggan 100
+PK-1183,183,2026-11-11 12:27:36,2026-11-11,12,Rabu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,daun-jeruk,ijo,15000,Pelanggan 032
+PK-1184,184,2026-11-11 12:28:23,2026-11-11,12,Rabu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,3,45000,sayap,putih,bawang,45000,Pelanggan 128
+PK-1185,185,2026-11-11 12:28:29,2026-11-11,12,Rabu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,sayap,daun-jeruk,ijo,30000,Pelanggan 097
+PK-1185,185,2026-11-11 12:28:29,2026-11-11,12,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,daun-jeruk,bawang,30000,Pelanggan 097
+PK-1186,186,2026-11-11 12:31:18,2026-11-11,12,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 049
+PK-1187,187,2026-11-11 12:32:00,2026-11-11,12,Rabu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,dada,daun-jeruk,ijo,47000,Pelanggan 130
+PK-1187,187,2026-11-11 12:32:00,2026-11-11,12,Rabu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,putih,ijo,47000,Pelanggan 130
+PK-1188,188,2026-11-11 12:37:51,2026-11-11,12,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,bawang,15000,Pelanggan 148
+PK-1189,189,2026-11-11 13:13:24,2026-11-11,13,Rabu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,2,30000,,putih,ijo,45000,Pelanggan 106
+PK-1189,189,2026-11-11 13:13:24,2026-11-11,13,Rabu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,daun-jeruk,ijo,45000,Pelanggan 106
+PK-1190,190,2026-11-11 13:15:29,2026-11-11,13,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,ijo,15000,Pelanggan 052
+PK-1191,191,2026-11-11 13:28:13,2026-11-11,13,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,putih,ijo,15000,Pelanggan 041
+PK-1192,192,2026-11-11 13:30:12,2026-11-11,13,Rabu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,ijo,30000,Pelanggan 100
+PK-1192,192,2026-11-11 13:30:12,2026-11-11,13,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-bawah,putih,ijo,30000,Pelanggan 100
+PK-1193,193,2026-11-11 13:44:06,2026-11-11,13,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-bawah,putih,bawang,15000,Pelanggan 124
+PK-1194,194,2026-11-11 13:48:07,2026-11-11,13,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 054
+PK-1195,195,2026-11-11 13:48:26,2026-11-11,13,Rabu,Dibatalkan,tidak,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,paha-bawah,putih,bawang,30000,Pelanggan 092
+PK-1196,196,2026-11-11 14:49:47,2026-11-11,14,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,sayap,putih,ijo,15000,Pelanggan 128
+PK-1197,197,2026-11-11 17:40:35,2026-11-11,17,Rabu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,daun-jeruk,bawang,15000,Pelanggan 065
+PK-1198,198,2026-11-11 18:51:21,2026-11-11,18,Rabu,Dibatalkan,tidak,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,ijo,15000,Pelanggan 056
+PK-1199,199,2026-11-11 19:13:07,2026-11-11,19,Rabu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 061
+PK-1200,200,2026-11-11 21:25:07,2026-11-11,21,Rabu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,paha-bawah,daun-jeruk,bawang,17000,Pelanggan 035
+PK-1201,201,2026-11-12 11:16:32,2026-11-12,11,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,dada,putih,ijo,30000,Pelanggan 116
+PK-1202,202,2026-11-12 11:25:57,2026-11-12,11,Kamis,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,sayap,putih,bawang,15000,Pelanggan 053
+PK-1203,203,2026-11-12 11:51:28,2026-11-12,11,Kamis,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,paha-bawah,putih,ijo,17000,Pelanggan 137
+PK-1204,204,2026-11-12 12:02:02,2026-11-12,12,Kamis,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,paha-bawah,putih,ijo,34000,Pelanggan 051
+PK-1204,204,2026-11-12 12:02:02,2026-11-12,12,Kamis,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,putih,ijo,34000,Pelanggan 051
+PK-1205,205,2026-11-12 12:03:23,2026-11-12,12,Kamis,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,ijo,15000,Pelanggan 061
+PK-1206,206,2026-11-12 12:41:21,2026-11-12,12,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,3,45000,paha-bawah,putih,ijo,75000,Pelanggan 145
+PK-1206,206,2026-11-12 12:41:21,2026-11-12,12,Kamis,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,dada,daun-jeruk,ijo,75000,Pelanggan 145
+PK-1207,207,2026-11-12 12:58:20,2026-11-12,12,Kamis,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,daun-jeruk,bawang,30000,Pelanggan 109
+PK-1207,207,2026-11-12 12:58:20,2026-11-12,12,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 109
+PK-1208,208,2026-11-12 13:11:07,2026-11-12,13,Kamis,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,sayap,putih,bawang,15000,Pelanggan 045
+PK-1209,209,2026-11-12 13:27:11,2026-11-12,13,Kamis,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,ijo,15000,Pelanggan 049
+PK-1210,210,2026-11-12 13:28:27,2026-11-12,13,Kamis,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,ijo,30000,Pelanggan 121
+PK-1210,210,2026-11-12 13:28:27,2026-11-12,13,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 121
+PK-1211,211,2026-11-12 13:39:50,2026-11-12,13,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,sayap,putih,ijo,30000,Pelanggan 145
+PK-1212,212,2026-11-12 13:47:40,2026-11-12,13,Kamis,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,daun-jeruk,bawang,15000,Pelanggan 037
+PK-1213,213,2026-11-12 13:59:56,2026-11-12,13,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,ijo,15000,Pelanggan 009
+PK-1214,214,2026-11-12 15:14:48,2026-11-12,15,Kamis,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,daun-jeruk,bawang,30000,Pelanggan 090
+PK-1214,214,2026-11-12 15:14:48,2026-11-12,15,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,daun-jeruk,bawang,30000,Pelanggan 090
+PK-1215,215,2026-11-12 15:38:11,2026-11-12,15,Kamis,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,ijo,15000,Pelanggan 121
+PK-1216,216,2026-11-12 18:28:35,2026-11-12,18,Kamis,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 008
+PK-1217,217,2026-11-12 19:12:18,2026-11-12,19,Kamis,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,2,34000,paha-atas,putih,ijo,34000,Pelanggan 027
+PK-1218,218,2026-11-12 19:30:32,2026-11-12,19,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,sayap,putih,bawang,32000,Pelanggan 135
+PK-1218,218,2026-11-12 19:30:32,2026-11-12,19,Kamis,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,sayap,daun-jeruk,ijo,32000,Pelanggan 135
+PK-1219,219,2026-11-12 19:44:20,2026-11-12,19,Kamis,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,dada,putih,bawang,30000,Pelanggan 011
+PK-1220,220,2026-11-12 20:43:53,2026-11-12,20,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 077
+PK-1221,221,2026-11-12 21:12:56,2026-11-12,21,Kamis,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,2,30000,,putih,bawang,45000,Pelanggan 061
+PK-1221,221,2026-11-12 21:12:56,2026-11-12,21,Kamis,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,45000,Pelanggan 061
+PK-1222,222,2026-11-12 21:19:21,2026-11-12,21,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,ijo,15000,Pelanggan 029
+PK-1223,223,2026-11-13 8:17:23,2026-11-13,8,Jumat,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 055
+PK-1224,224,2026-11-13 8:38:18,2026-11-13,8,Jumat,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,daun-jeruk,bawang,15000,Pelanggan 100
+PK-1225,225,2026-11-13 9:48:29,2026-11-13,9,Jumat,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,daun-jeruk,bawang,17000,Pelanggan 150
+PK-1226,226,2026-11-13 11:28:08,2026-11-13,11,Jumat,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,ijo,15000,Pelanggan 033
+PK-1227,227,2026-11-13 11:48:44,2026-11-13,11,Jumat,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,paha-bawah,putih,bawang,30000,Pelanggan 010
+PK-1228,228,2026-11-13 12:05:12,2026-11-13,12,Jumat,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 114
+PK-1229,229,2026-11-13 12:47:20,2026-11-13,12,Jumat,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 020
+PK-1230,230,2026-11-13 13:15:41,2026-11-13,13,Jumat,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,sayap,putih,ijo,15000,Pelanggan 088
+PK-1231,231,2026-11-13 13:55:56,2026-11-13,13,Jumat,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,dada,putih,bawang,30000,Pelanggan 039
+PK-1232,232,2026-11-13 18:00:44,2026-11-13,18,Jumat,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,2,34000,paha-bawah,putih,bawang,49000,Pelanggan 002
+PK-1232,232,2026-11-13 18:00:44,2026-11-13,18,Jumat,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,putih,bawang,49000,Pelanggan 002
+PK-1233,233,2026-11-13 18:22:44,2026-11-13,18,Jumat,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,sayap,putih,ijo,15000,Pelanggan 101
+PK-1234,234,2026-11-13 18:27:17,2026-11-13,18,Jumat,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 074
+PK-1235,235,2026-11-13 18:40:35,2026-11-13,18,Jumat,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,dada,daun-jeruk,bawang,30000,Pelanggan 010
+PK-1236,236,2026-11-13 19:20:14,2026-11-13,19,Jumat,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-atas,putih,ijo,30000,Pelanggan 066
+PK-1236,236,2026-11-13 19:20:14,2026-11-13,19,Jumat,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,sayap,putih,bawang,30000,Pelanggan 066
+PK-1237,237,2026-11-13 19:36:42,2026-11-13,19,Jumat,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,2,30000,,putih,bawang,30000,Pelanggan 066
+PK-1238,238,2026-11-13 20:18:36,2026-11-13,20,Jumat,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,sayap,putih,ijo,15000,Pelanggan 036
+PK-1239,239,2026-11-14 8:14:09,2026-11-14,8,Sabtu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,2,30000,,putih,bawang,30000,Pelanggan 101
+PK-1240,240,2026-11-14 8:45:08,2026-11-14,8,Sabtu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,paha-atas,daun-jeruk,ijo,30000,Pelanggan 020
+PK-1241,241,2026-11-14 11:28:37,2026-11-14,11,Sabtu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,sayap,putih,bawang,30000,Pelanggan 140
+PK-1242,242,2026-11-14 11:39:21,2026-11-14,11,Sabtu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-atas,putih,bawang,15000,Pelanggan 136
+PK-1243,243,2026-11-14 12:10:05,2026-11-14,12,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,32000,Pelanggan 012
+PK-1243,243,2026-11-14 12:10:05,2026-11-14,12,Sabtu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,putih,ijo,32000,Pelanggan 012
+PK-1244,244,2026-11-14 12:35:37,2026-11-14,12,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,paha-atas,putih,bawang,30000,Pelanggan 144
+PK-1245,245,2026-11-14 12:39:48,2026-11-14,12,Sabtu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,daun-jeruk,bawang,15000,Pelanggan 150
+PK-1246,246,2026-11-14 12:46:26,2026-11-14,12,Sabtu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 077
+PK-1246,246,2026-11-14 12:46:26,2026-11-14,12,Sabtu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 077
+PK-1247,247,2026-11-14 12:53:57,2026-11-14,12,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 003
+PK-1248,248,2026-11-14 12:58:55,2026-11-14,12,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,putih,bawang,30000,Pelanggan 148
+PK-1248,248,2026-11-14 12:58:55,2026-11-14,12,Sabtu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,daun-jeruk,bawang,30000,Pelanggan 148
+PK-1249,249,2026-11-14 13:26:17,2026-11-14,13,Sabtu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,putih,bawang,15000,Pelanggan 142
+PK-1250,250,2026-11-14 13:33:37,2026-11-14,13,Sabtu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,2,30000,,putih,ijo,60000,Pelanggan 037
+PK-1250,250,2026-11-14 13:33:37,2026-11-14,13,Sabtu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,2,30000,,putih,bawang,60000,Pelanggan 037
+PK-1251,251,2026-11-14 13:39:33,2026-11-14,13,Sabtu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,30000,Pelanggan 006
+PK-1251,251,2026-11-14 13:39:33,2026-11-14,13,Sabtu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,30000,Pelanggan 006
+PK-1252,252,2026-11-14 13:53:43,2026-11-14,13,Sabtu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-bawah,putih,bawang,15000,Pelanggan 120
+PK-1253,253,2026-11-14 14:59:45,2026-11-14,14,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,ijo,15000,Pelanggan 142
+PK-1254,254,2026-11-14 16:37:32,2026-11-14,16,Sabtu,Dibatalkan,tidak,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,paha-atas,putih,bawang,17000,Pelanggan 134
+PK-1255,255,2026-11-14 18:14:40,2026-11-14,18,Sabtu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,sayap,putih,bawang,32000,Pelanggan 030
+PK-1255,255,2026-11-14 18:14:40,2026-11-14,18,Sabtu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,32000,Pelanggan 030
+PK-1256,256,2026-11-14 18:21:33,2026-11-14,18,Sabtu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,2,34000,dada,putih,ijo,34000,Pelanggan 017
+PK-1257,257,2026-11-14 18:59:02,2026-11-14,18,Sabtu,Dibatalkan,tidak,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,paha-atas,daun-jeruk,bawang,45000,Pelanggan 010
+PK-1257,257,2026-11-14 18:59:02,2026-11-14,18,Sabtu,Dibatalkan,tidak,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,sayap,putih,bawang,45000,Pelanggan 010
+PK-1258,258,2026-11-14 19:06:26,2026-11-14,19,Sabtu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,daun-jeruk,bawang,47000,Pelanggan 136
+PK-1258,258,2026-11-14 19:06:26,2026-11-14,19,Sabtu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,paha-atas,daun-jeruk,ijo,47000,Pelanggan 136
+PK-1259,259,2026-11-14 19:16:49,2026-11-14,19,Sabtu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 006
+PK-1260,260,2026-11-14 20:20:45,2026-11-14,20,Sabtu,Dibatalkan,tidak,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,3,45000,paha-bawah,putih,bawang,60000,Pelanggan 011
+PK-1260,260,2026-11-14 20:20:45,2026-11-14,20,Sabtu,Dibatalkan,tidak,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,putih,ijo,60000,Pelanggan 011
+PK-1261,261,2026-11-14 20:46:37,2026-11-14,20,Sabtu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-bawah,putih,ijo,15000,Pelanggan 107
+PK-1262,262,2026-11-15 11:30:18,2026-11-15,11,Minggu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,15000,Pelanggan 055
+PK-1263,263,2026-11-15 11:31:30,2026-11-15,11,Minggu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,dada,putih,ijo,30000,Pelanggan 039
+PK-1264,264,2026-11-15 11:33:05,2026-11-15,11,Minggu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 001
+PK-1265,265,2026-11-15 11:33:28,2026-11-15,11,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,daun-jeruk,bawang,32000,Pelanggan 024
+PK-1265,265,2026-11-15 11:33:28,2026-11-15,11,Minggu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,paha-bawah,putih,bawang,32000,Pelanggan 024
+PK-1266,266,2026-11-15 11:57:49,2026-11-15,11,Minggu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,putih,ijo,15000,Pelanggan 042
+PK-1267,267,2026-11-15 12:01:56,2026-11-15,12,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,bawang,30000,Pelanggan 055
+PK-1267,267,2026-11-15 12:01:56,2026-11-15,12,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 055
+PK-1268,268,2026-11-15 12:04:50,2026-11-15,12,Minggu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 070
+PK-1269,269,2026-11-15 12:11:05,2026-11-15,12,Minggu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 080
+PK-1269,269,2026-11-15 12:11:05,2026-11-15,12,Minggu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,ijo,30000,Pelanggan 080
+PK-1270,270,2026-11-15 12:23:46,2026-11-15,12,Minggu,Dibatalkan,tidak,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,bawang,15000,Pelanggan 106
+PK-1271,271,2026-11-15 13:11:56,2026-11-15,13,Minggu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,putih,bawang,15000,Pelanggan 106
+PK-1272,272,2026-11-15 13:18:26,2026-11-15,13,Minggu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,dada,putih,ijo,30000,Pelanggan 083
+PK-1273,273,2026-11-15 13:44:35,2026-11-15,13,Minggu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-bawah,putih,bawang,15000,Pelanggan 017
+PK-1274,274,2026-11-15 13:49:30,2026-11-15,13,Minggu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 112
+PK-1275,275,2026-11-15 13:58:53,2026-11-15,13,Minggu,Dibatalkan,tidak,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,dada,daun-jeruk,bawang,30000,Pelanggan 067
+PK-1276,276,2026-11-15 16:51:58,2026-11-15,16,Minggu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,putih,ijo,51000,Pelanggan 062
+PK-1276,276,2026-11-15 16:51:58,2026-11-15,16,Minggu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,2,34000,dada,daun-jeruk,bawang,51000,Pelanggan 062
+PK-1277,277,2026-11-15 18:10:44,2026-11-15,18,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,paha-atas,daun-jeruk,bawang,47000,Pelanggan 104
+PK-1277,277,2026-11-15 18:10:44,2026-11-15,18,Minggu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,putih,ijo,47000,Pelanggan 104
+PK-1278,278,2026-11-15 18:22:39,2026-11-15,18,Minggu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,paha-atas,daun-jeruk,ijo,30000,Pelanggan 020
+PK-1279,279,2026-11-15 19:11:30,2026-11-15,19,Minggu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-atas,daun-jeruk,bawang,30000,Pelanggan 112
+PK-1279,279,2026-11-15 19:11:30,2026-11-15,19,Minggu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 112
+PK-1280,280,2026-11-15 19:16:27,2026-11-15,19,Minggu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-bawah,putih,bawang,30000,Pelanggan 108
+PK-1280,280,2026-11-15 19:16:27,2026-11-15,19,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,daun-jeruk,bawang,30000,Pelanggan 108
+PK-1281,281,2026-11-16 9:40:57,2026-11-16,9,Senin,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,15000,Pelanggan 003
+PK-1282,282,2026-11-16 9:47:48,2026-11-16,9,Senin,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,sayap,putih,ijo,15000,Pelanggan 077
+PK-1283,283,2026-11-16 9:53:49,2026-11-16,9,Senin,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,paha-atas,daun-jeruk,bawang,30000,Pelanggan 030
+PK-1284,284,2026-11-16 11:04:41,2026-11-16,11,Senin,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,paha-atas,daun-jeruk,ijo,30000,Pelanggan 023
+PK-1285,285,2026-11-16 12:17:54,2026-11-16,12,Senin,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,3,45000,sayap,daun-jeruk,ijo,45000,Pelanggan 081
+PK-1286,286,2026-11-16 12:37:58,2026-11-16,12,Senin,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 057
+PK-1287,287,2026-11-16 12:46:01,2026-11-16,12,Senin,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,daun-jeruk,bawang,30000,Pelanggan 017
+PK-1287,287,2026-11-16 12:46:01,2026-11-16,12,Senin,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,daun-jeruk,ijo,30000,Pelanggan 017
+PK-1288,288,2026-11-16 12:49:02,2026-11-16,12,Senin,Dibatalkan,tidak,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,paha-bawah,daun-jeruk,bawang,32000,Pelanggan 058
+PK-1288,288,2026-11-16 12:49:02,2026-11-16,12,Senin,Dibatalkan,tidak,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,putih,bawang,32000,Pelanggan 058
+PK-1289,289,2026-11-16 12:59:31,2026-11-16,12,Senin,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,sayap,daun-jeruk,bawang,32000,Pelanggan 035
+PK-1289,289,2026-11-16 12:59:31,2026-11-16,12,Senin,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,daun-jeruk,bawang,32000,Pelanggan 035
+PK-1290,290,2026-11-16 14:11:37,2026-11-16,14,Senin,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,sayap,daun-jeruk,bawang,15000,Pelanggan 137
+PK-1291,291,2026-11-16 17:58:10,2026-11-16,17,Senin,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,putih,ijo,15000,Pelanggan 149
+PK-1292,292,2026-11-16 18:00:59,2026-11-16,18,Senin,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,dada,putih,bawang,30000,Pelanggan 004
+PK-1293,293,2026-11-16 18:20:22,2026-11-16,18,Senin,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,dada,putih,bawang,30000,Pelanggan 077
+PK-1294,294,2026-11-16 18:21:19,2026-11-16,18,Senin,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-bawah,daun-jeruk,bawang,15000,Pelanggan 122
+PK-1295,295,2026-11-16 18:47:41,2026-11-16,18,Senin,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,daun-jeruk,ijo,15000,Pelanggan 032
+PK-1296,296,2026-11-16 18:56:59,2026-11-16,18,Senin,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,15000,Pelanggan 033
+PK-1297,297,2026-11-16 19:24:48,2026-11-16,19,Senin,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,paha-bawah,putih,bawang,30000,Pelanggan 012
+PK-1298,298,2026-11-16 20:27:26,2026-11-16,20,Senin,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 003
+PK-1299,299,2026-11-17 12:13:35,2026-11-17,12,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,ijo,30000,Pelanggan 075
+PK-1299,299,2026-11-17 12:13:35,2026-11-17,12,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,daun-jeruk,ijo,30000,Pelanggan 075
+PK-1300,300,2026-11-17 12:18:38,2026-11-17,12,Selasa,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 007
+PK-1301,301,2026-11-17 12:18:59,2026-11-17,12,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 146
+PK-1302,302,2026-11-17 12:32:13,2026-11-17,12,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 067
+PK-1303,303,2026-11-17 12:36:32,2026-11-17,12,Selasa,Dibatalkan,tidak,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-bawah,putih,ijo,15000,Pelanggan 140
+PK-1304,304,2026-11-17 12:41:40,2026-11-17,12,Selasa,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,paha-bawah,daun-jeruk,ijo,30000,Pelanggan 136
+PK-1305,305,2026-11-17 12:47:02,2026-11-17,12,Selasa,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,15000,Pelanggan 026
+PK-1306,306,2026-11-17 12:53:31,2026-11-17,12,Selasa,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,daun-jeruk,bawang,30000,Pelanggan 098
+PK-1306,306,2026-11-17 12:53:31,2026-11-17,12,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,sayap,putih,ijo,30000,Pelanggan 098
+PK-1307,307,2026-11-17 12:55:04,2026-11-17,12,Selasa,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,3,45000,paha-bawah,daun-jeruk,ijo,60000,Pelanggan 135
+PK-1307,307,2026-11-17 12:55:04,2026-11-17,12,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,ijo,60000,Pelanggan 135
+PK-1308,308,2026-11-17 13:05:13,2026-11-17,13,Selasa,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,3,45000,dada,daun-jeruk,bawang,45000,Pelanggan 139
+PK-1309,309,2026-11-17 13:30:00,2026-11-17,13,Selasa,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-bawah,daun-jeruk,bawang,30000,Pelanggan 032
+PK-1309,309,2026-11-17 13:30:00,2026-11-17,13,Selasa,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-bawah,putih,ijo,30000,Pelanggan 032
+PK-1310,310,2026-11-17 13:43:11,2026-11-17,13,Selasa,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 114
+PK-1311,311,2026-11-17 13:52:52,2026-11-17,13,Selasa,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,2,30000,,daun-jeruk,bawang,30000,Pelanggan 137
+PK-1312,312,2026-11-17 14:08:31,2026-11-17,14,Selasa,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,paha-bawah,putih,ijo,45000,Pelanggan 128
+PK-1312,312,2026-11-17 14:08:31,2026-11-17,14,Selasa,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,bawang,45000,Pelanggan 128
+PK-1313,313,2026-11-17 18:12:03,2026-11-17,18,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 073
+PK-1313,313,2026-11-17 18:12:03,2026-11-17,18,Selasa,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-bawah,putih,bawang,30000,Pelanggan 073
+PK-1314,314,2026-11-17 18:12:56,2026-11-17,18,Selasa,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 143
+PK-1315,315,2026-11-17 18:18:04,2026-11-17,18,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,3,45000,paha-atas,putih,bawang,60000,Pelanggan 137
+PK-1315,315,2026-11-17 18:18:04,2026-11-17,18,Selasa,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,ijo,60000,Pelanggan 137
+PK-1316,316,2026-11-17 19:03:40,2026-11-17,19,Selasa,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 073
+PK-1317,317,2026-11-17 19:06:22,2026-11-17,19,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,ijo,30000,Pelanggan 121
+PK-1317,317,2026-11-17 19:06:22,2026-11-17,19,Selasa,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,daun-jeruk,bawang,30000,Pelanggan 121
+PK-1318,318,2026-11-17 19:28:25,2026-11-17,19,Selasa,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,daun-jeruk,ijo,15000,Pelanggan 126
+PK-1319,319,2026-11-17 19:31:03,2026-11-17,19,Selasa,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,daun-jeruk,ijo,15000,Pelanggan 047
+PK-1320,320,2026-11-17 19:32:56,2026-11-17,19,Selasa,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,3,45000,dada,putih,bawang,45000,Pelanggan 094
+PK-1321,321,2026-11-18 9:30:59,2026-11-18,9,Rabu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,3,45000,dada,putih,bawang,45000,Pelanggan 122
+PK-1322,322,2026-11-18 11:12:19,2026-11-18,11,Rabu,Dibatalkan,tidak,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,dada,putih,bawang,45000,Pelanggan 070
+PK-1322,322,2026-11-18 11:12:19,2026-11-18,11,Rabu,Dibatalkan,tidak,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-bawah,putih,bawang,45000,Pelanggan 070
+PK-1323,323,2026-11-18 11:13:36,2026-11-18,11,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 034
+PK-1324,324,2026-11-18 11:24:51,2026-11-18,11,Rabu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,paha-atas,putih,ijo,30000,Pelanggan 092
+PK-1325,325,2026-11-18 11:28:31,2026-11-18,11,Rabu,Dibatalkan,tidak,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 103
+PK-1326,326,2026-11-18 12:12:47,2026-11-18,12,Rabu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 140
+PK-1327,327,2026-11-18 12:29:25,2026-11-18,12,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 095
+PK-1328,328,2026-11-18 12:30:02,2026-11-18,12,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-atas,putih,bawang,15000,Pelanggan 059
+PK-1329,329,2026-11-18 12:30:28,2026-11-18,12,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,sayap,putih,ijo,30000,Pelanggan 089
+PK-1329,329,2026-11-18 12:30:28,2026-11-18,12,Rabu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 089
+PK-1330,330,2026-11-18 12:43:37,2026-11-18,12,Rabu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,2,30000,,putih,bawang,30000,Pelanggan 103
+PK-1331,331,2026-11-18 13:08:46,2026-11-18,13,Rabu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 102
+PK-1332,332,2026-11-18 13:25:29,2026-11-18,13,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,ijo,30000,Pelanggan 077
+PK-1332,332,2026-11-18 13:25:29,2026-11-18,13,Rabu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 077
+PK-1333,333,2026-11-18 13:29:20,2026-11-18,13,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,ijo,15000,Pelanggan 097
+PK-1334,334,2026-11-18 13:38:07,2026-11-18,13,Rabu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,3,45000,dada,putih,bawang,45000,Pelanggan 127
+PK-1335,335,2026-11-18 15:47:31,2026-11-18,15,Rabu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,dada,putih,bawang,30000,Pelanggan 059
+PK-1336,336,2026-11-18 18:19:31,2026-11-18,18,Rabu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,daun-jeruk,bawang,30000,Pelanggan 033
+PK-1336,336,2026-11-18 18:19:31,2026-11-18,18,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,bawang,30000,Pelanggan 033
+PK-1337,337,2026-11-18 19:07:34,2026-11-18,19,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,sayap,putih,bawang,30000,Pelanggan 086
+PK-1337,337,2026-11-18 19:07:34,2026-11-18,19,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-bawah,putih,ijo,30000,Pelanggan 086
+PK-1338,338,2026-11-18 19:30:11,2026-11-18,19,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,bawang,30000,Pelanggan 032
+PK-1338,338,2026-11-18 19:30:11,2026-11-18,19,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,putih,ijo,30000,Pelanggan 032
+PK-1339,339,2026-11-18 20:29:58,2026-11-18,20,Rabu,Dibatalkan,tidak,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 008
+PK-1340,340,2026-11-19 9:46:01,2026-11-19,9,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,daun-jeruk,ijo,15000,Pelanggan 085
+PK-1341,341,2026-11-19 11:16:55,2026-11-19,11,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,ijo,15000,Pelanggan 050
+PK-1342,342,2026-11-19 12:02:22,2026-11-19,12,Kamis,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,3,45000,dada,putih,bawang,45000,Pelanggan 115
+PK-1343,343,2026-11-19 12:23:08,2026-11-19,12,Kamis,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-atas,putih,bawang,15000,Pelanggan 125
+PK-1344,344,2026-11-19 12:30:46,2026-11-19,12,Kamis,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,sayap,putih,bawang,17000,Pelanggan 101
+PK-1345,345,2026-11-19 12:48:33,2026-11-19,12,Kamis,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,sayap,putih,bawang,60000,Pelanggan 023
+PK-1345,345,2026-11-19 12:48:33,2026-11-19,12,Kamis,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,paha-bawah,putih,bawang,60000,Pelanggan 023
+PK-1346,346,2026-11-19 13:24:29,2026-11-19,13,Kamis,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,dada,daun-jeruk,bawang,30000,Pelanggan 109
+PK-1347,347,2026-11-19 13:31:33,2026-11-19,13,Kamis,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,paha-bawah,daun-jeruk,bawang,45000,Pelanggan 111
+PK-1347,347,2026-11-19 13:31:33,2026-11-19,13,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,putih,bawang,45000,Pelanggan 111
+PK-1348,348,2026-11-19 13:36:14,2026-11-19,13,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,dada,daun-jeruk,bawang,30000,Pelanggan 056
+PK-1349,349,2026-11-19 13:48:33,2026-11-19,13,Kamis,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,putih,bawang,32000,Pelanggan 150
+PK-1349,349,2026-11-19 13:48:33,2026-11-19,13,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,bawang,32000,Pelanggan 150
+PK-1350,350,2026-11-19 14:57:46,2026-11-19,14,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 014
+PK-1351,351,2026-11-19 15:09:49,2026-11-19,15,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,putih,bawang,30000,Pelanggan 127
+PK-1351,351,2026-11-19 15:09:49,2026-11-19,15,Kamis,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 127
+PK-1352,352,2026-11-19 15:40:41,2026-11-19,15,Kamis,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,paha-atas,daun-jeruk,bawang,45000,Pelanggan 060
+PK-1352,352,2026-11-19 15:40:41,2026-11-19,15,Kamis,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-atas,putih,bawang,45000,Pelanggan 060
+PK-1353,353,2026-11-19 17:36:23,2026-11-19,17,Kamis,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,sayap,putih,ijo,15000,Pelanggan 085
+PK-1354,354,2026-11-19 18:21:33,2026-11-19,18,Kamis,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-atas,putih,bawang,45000,Pelanggan 010
+PK-1354,354,2026-11-19 18:21:33,2026-11-19,18,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,sayap,daun-jeruk,bawang,45000,Pelanggan 010
+PK-1355,355,2026-11-19 19:02:46,2026-11-19,19,Kamis,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,sayap,putih,bawang,45000,Pelanggan 135
+PK-1355,355,2026-11-19 19:02:46,2026-11-19,19,Kamis,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,dada,putih,bawang,45000,Pelanggan 135
+PK-1356,356,2026-11-19 19:45:04,2026-11-19,19,Kamis,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,dada,putih,ijo,30000,Pelanggan 074
+PK-1357,357,2026-11-19 20:58:37,2026-11-19,20,Kamis,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,daun-jeruk,bawang,17000,Pelanggan 141
+PK-1358,358,2026-11-20 11:22:20,2026-11-20,11,Jumat,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,3,51000,dada,putih,bawang,51000,Pelanggan 124
+PK-1359,359,2026-11-20 11:37:05,2026-11-20,11,Jumat,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,2,30000,,putih,bawang,30000,Pelanggan 051
+PK-1360,360,2026-11-20 11:43:20,2026-11-20,11,Jumat,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,daun-jeruk,bawang,32000,Pelanggan 014
+PK-1360,360,2026-11-20 11:43:20,2026-11-20,11,Jumat,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,sayap,putih,bawang,32000,Pelanggan 014
+PK-1361,361,2026-11-20 11:53:03,2026-11-20,11,Jumat,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,3,45000,paha-bawah,putih,ijo,45000,Pelanggan 010
+PK-1362,362,2026-11-20 12:05:38,2026-11-20,12,Jumat,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,daun-jeruk,bawang,15000,Pelanggan 037
+PK-1363,363,2026-11-20 12:10:50,2026-11-20,12,Jumat,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,2,34000,dada,daun-jeruk,bawang,64000,Pelanggan 150
+PK-1363,363,2026-11-20 12:10:50,2026-11-20,12,Jumat,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,sayap,daun-jeruk,ijo,64000,Pelanggan 150
+PK-1364,364,2026-11-20 12:17:24,2026-11-20,12,Jumat,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,15000,Pelanggan 071
+PK-1365,365,2026-11-20 12:31:07,2026-11-20,12,Jumat,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-bawah,putih,ijo,60000,Pelanggan 024
+PK-1365,365,2026-11-20 12:31:07,2026-11-20,12,Jumat,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,dada,daun-jeruk,ijo,60000,Pelanggan 024
+PK-1365,365,2026-11-20 12:31:07,2026-11-20,12,Jumat,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,putih,ijo,60000,Pelanggan 024
+PK-1366,366,2026-11-20 12:44:26,2026-11-20,12,Jumat,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-bawah,putih,bawang,15000,Pelanggan 043
+PK-1367,367,2026-11-20 12:50:45,2026-11-20,12,Jumat,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,2,30000,,putih,ijo,30000,Pelanggan 102
+PK-1368,368,2026-11-20 13:08:20,2026-11-20,13,Jumat,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,3,45000,dada,putih,bawang,45000,Pelanggan 113
+PK-1369,369,2026-11-20 13:56:51,2026-11-20,13,Jumat,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,dada,daun-jeruk,bawang,30000,Pelanggan 017
+PK-1370,370,2026-11-20 13:59:20,2026-11-20,13,Jumat,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,sayap,putih,bawang,15000,Pelanggan 067
+PK-1371,371,2026-11-20 18:08:22,2026-11-20,18,Jumat,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,paha-bawah,daun-jeruk,bawang,30000,Pelanggan 049
+PK-1372,372,2026-11-20 18:15:22,2026-11-20,18,Jumat,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,bawang,45000,Pelanggan 124
+PK-1372,372,2026-11-20 18:15:22,2026-11-20,18,Jumat,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,dada,putih,bawang,45000,Pelanggan 124
+PK-1373,373,2026-11-20 18:20:56,2026-11-20,18,Jumat,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 089
+PK-1374,374,2026-11-20 19:00:09,2026-11-20,19,Jumat,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,3,45000,dada,putih,bawang,45000,Pelanggan 138
+PK-1375,375,2026-11-20 19:37:31,2026-11-20,19,Jumat,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,2,30000,,daun-jeruk,bawang,30000,Pelanggan 089
+PK-1376,376,2026-11-21 11:13:04,2026-11-21,11,Sabtu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,3,45000,,putih,bawang,60000,Pelanggan 062
+PK-1376,376,2026-11-21 11:13:04,2026-11-21,11,Sabtu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,60000,Pelanggan 062
+PK-1377,377,2026-11-21 11:36:43,2026-11-21,11,Sabtu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,sayap,putih,bawang,15000,Pelanggan 037
+PK-1378,378,2026-11-21 11:52:49,2026-11-21,11,Sabtu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,ijo,15000,Pelanggan 137
+PK-1379,379,2026-11-21 12:08:59,2026-11-21,12,Sabtu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,2,34000,paha-bawah,putih,ijo,34000,Pelanggan 094
+PK-1380,380,2026-11-21 12:14:56,2026-11-21,12,Sabtu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,15000,Pelanggan 121
+PK-1381,381,2026-11-21 12:28:15,2026-11-21,12,Sabtu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,2,30000,,putih,ijo,30000,Pelanggan 148
+PK-1382,382,2026-11-21 12:37:20,2026-11-21,12,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,dada,putih,bawang,30000,Pelanggan 110
+PK-1383,383,2026-11-21 12:48:21,2026-11-21,12,Sabtu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,paha-atas,daun-jeruk,bawang,17000,Pelanggan 013
+PK-1384,384,2026-11-21 12:50:31,2026-11-21,12,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,ijo,15000,Pelanggan 048
+PK-1385,385,2026-11-21 13:03:50,2026-11-21,13,Sabtu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,sayap,daun-jeruk,ijo,34000,Pelanggan 024
+PK-1385,385,2026-11-21 13:03:50,2026-11-21,13,Sabtu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,paha-bawah,putih,ijo,34000,Pelanggan 024
+PK-1386,386,2026-11-21 13:22:44,2026-11-21,13,Sabtu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 096
+PK-1386,386,2026-11-21 13:22:44,2026-11-21,13,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,sayap,daun-jeruk,ijo,30000,Pelanggan 096
+PK-1387,387,2026-11-21 13:32:56,2026-11-21,13,Sabtu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-bawah,putih,bawang,30000,Pelanggan 095
+PK-1387,387,2026-11-21 13:32:56,2026-11-21,13,Sabtu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,ijo,30000,Pelanggan 095
+PK-1388,388,2026-11-21 13:33:58,2026-11-21,13,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 050
+PK-1388,388,2026-11-21 13:33:58,2026-11-21,13,Sabtu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,ijo,30000,Pelanggan 050
+PK-1389,389,2026-11-21 13:46:02,2026-11-21,13,Sabtu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,2,30000,,daun-jeruk,bawang,30000,Pelanggan 113
+PK-1390,390,2026-11-21 14:52:32,2026-11-21,14,Sabtu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,2,34000,paha-atas,daun-jeruk,ijo,49000,Pelanggan 049
+PK-1390,390,2026-11-21 14:52:32,2026-11-21,14,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,bawang,49000,Pelanggan 049
+PK-1391,391,2026-11-21 17:10:18,2026-11-21,17,Sabtu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 036
+PK-1392,392,2026-11-21 17:54:23,2026-11-21,17,Sabtu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 086
+PK-1393,393,2026-11-21 18:00:41,2026-11-21,18,Sabtu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,putih,bawang,15000,Pelanggan 012
+PK-1394,394,2026-11-21 18:19:30,2026-11-21,18,Sabtu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,dada,putih,ijo,45000,Pelanggan 081
+PK-1394,394,2026-11-21 18:19:30,2026-11-21,18,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,45000,Pelanggan 081
+PK-1395,395,2026-11-21 18:45:43,2026-11-21,18,Sabtu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,sayap,putih,bawang,15000,Pelanggan 013
+PK-1396,396,2026-11-21 18:52:44,2026-11-21,18,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,dada,putih,ijo,30000,Pelanggan 119
+PK-1397,397,2026-11-21 18:55:06,2026-11-21,18,Sabtu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,30000,Pelanggan 049
+PK-1397,397,2026-11-21 18:55:06,2026-11-21,18,Sabtu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,ijo,30000,Pelanggan 049
+PK-1398,398,2026-11-21 18:55:22,2026-11-21,18,Sabtu,Dibatalkan,tidak,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,daun-jeruk,ijo,15000,Pelanggan 084
+PK-1399,399,2026-11-21 19:12:13,2026-11-21,19,Sabtu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,dada,daun-jeruk,bawang,30000,Pelanggan 033
+PK-1400,400,2026-11-21 19:16:45,2026-11-21,19,Sabtu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,sayap,daun-jeruk,bawang,15000,Pelanggan 140
+PK-1401,401,2026-11-21 19:57:15,2026-11-21,19,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,daun-jeruk,bawang,15000,Pelanggan 004
+PK-1402,402,2026-11-21 20:34:03,2026-11-21,20,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,paha-bawah,putih,bawang,30000,Pelanggan 009
+PK-1403,403,2026-11-22 9:04:30,2026-11-22,9,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,sayap,putih,bawang,15000,Pelanggan 079
+PK-1404,404,2026-11-22 10:03:28,2026-11-22,10,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,paha-bawah,putih,bawang,30000,Pelanggan 097
+PK-1405,405,2026-11-22 10:45:54,2026-11-22,10,Minggu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,paha-bawah,daun-jeruk,ijo,30000,Pelanggan 009
+PK-1406,406,2026-11-22 11:04:09,2026-11-22,11,Minggu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,paha-bawah,daun-jeruk,bawang,45000,Pelanggan 035
+PK-1406,406,2026-11-22 11:04:09,2026-11-22,11,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,putih,ijo,45000,Pelanggan 035
+PK-1407,407,2026-11-22 11:24:30,2026-11-22,11,Minggu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,dada,daun-jeruk,ijo,30000,Pelanggan 009
+PK-1408,408,2026-11-22 11:28:59,2026-11-22,11,Minggu,Dibatalkan,tidak,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,3,45000,dada,putih,bawang,45000,Pelanggan 071
+PK-1409,409,2026-11-22 12:07:58,2026-11-22,12,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,paha-atas,putih,bawang,30000,Pelanggan 078
+PK-1410,410,2026-11-22 12:14:23,2026-11-22,12,Minggu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 044
+PK-1410,410,2026-11-22 12:14:23,2026-11-22,12,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,putih,bawang,30000,Pelanggan 044
+PK-1411,411,2026-11-22 12:17:06,2026-11-22,12,Minggu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,dada,putih,bawang,30000,Pelanggan 038
+PK-1412,412,2026-11-22 12:17:51,2026-11-22,12,Minggu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,daun-jeruk,bawang,15000,Pelanggan 012
+PK-1413,413,2026-11-22 12:21:46,2026-11-22,12,Minggu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,putih,ijo,47000,Pelanggan 056
+PK-1413,413,2026-11-22 12:21:46,2026-11-22,12,Minggu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,dada,putih,bawang,47000,Pelanggan 056
+PK-1414,414,2026-11-22 12:25:01,2026-11-22,12,Minggu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,3,45000,dada,putih,bawang,45000,Pelanggan 013
+PK-1415,415,2026-11-22 12:36:07,2026-11-22,12,Minggu,Dibatalkan,tidak,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 115
+PK-1416,416,2026-11-22 13:13:48,2026-11-22,13,Minggu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-atas,daun-jeruk,ijo,32000,Pelanggan 028
+PK-1416,416,2026-11-22 13:13:48,2026-11-22,13,Minggu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,putih,bawang,32000,Pelanggan 028
+PK-1417,417,2026-11-22 13:32:43,2026-11-22,13,Minggu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 033
+PK-1418,418,2026-11-22 13:53:40,2026-11-22,13,Minggu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,putih,bawang,15000,Pelanggan 123
+PK-1419,419,2026-11-22 16:15:11,2026-11-22,16,Minggu,Dibatalkan,tidak,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 091
+PK-1420,420,2026-11-22 16:16:50,2026-11-22,16,Minggu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 113
+PK-1421,421,2026-11-22 17:46:36,2026-11-22,17,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,bawang,15000,Pelanggan 079
+PK-1422,422,2026-11-22 18:17:20,2026-11-22,18,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,sayap,putih,bawang,30000,Pelanggan 138
+PK-1423,423,2026-11-22 19:07:25,2026-11-22,19,Minggu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,paha-atas,putih,ijo,60000,Pelanggan 139
+PK-1423,423,2026-11-22 19:07:25,2026-11-22,19,Minggu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,60000,Pelanggan 139
+PK-1423,423,2026-11-22 19:07:25,2026-11-22,19,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,bawang,60000,Pelanggan 139
+PK-1424,424,2026-11-22 19:38:44,2026-11-22,19,Minggu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,daun-jeruk,ijo,45000,Pelanggan 063
+PK-1424,424,2026-11-22 19:38:44,2026-11-22,19,Minggu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,sayap,daun-jeruk,bawang,45000,Pelanggan 063
+PK-1425,425,2026-11-22 20:04:11,2026-11-22,20,Minggu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,putih,ijo,15000,Pelanggan 033
+PK-1426,426,2026-11-22 20:14:34,2026-11-22,20,Minggu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,15000,Pelanggan 068
+PK-1427,427,2026-11-23 9:19:40,2026-11-23,9,Senin,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,2,30000,,putih,bawang,30000,Pelanggan 080
+PK-1428,428,2026-11-23 9:46:04,2026-11-23,9,Senin,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-bawah,putih,bawang,15000,Pelanggan 122
+PK-1429,429,2026-11-23 12:03:45,2026-11-23,12,Senin,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-bawah,daun-jeruk,ijo,15000,Pelanggan 041
+PK-1430,430,2026-11-23 12:09:50,2026-11-23,12,Senin,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,ijo,15000,Pelanggan 040
+PK-1431,431,2026-11-23 12:32:20,2026-11-23,12,Senin,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-atas,daun-jeruk,bawang,30000,Pelanggan 149
+PK-1431,431,2026-11-23 12:32:20,2026-11-23,12,Senin,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 149
+PK-1432,432,2026-11-23 12:35:26,2026-11-23,12,Senin,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,sayap,daun-jeruk,bawang,30000,Pelanggan 007
+PK-1433,433,2026-11-23 12:41:04,2026-11-23,12,Senin,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 008
+PK-1434,434,2026-11-23 12:53:36,2026-11-23,12,Senin,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,daun-jeruk,bawang,15000,Pelanggan 144
+PK-1435,435,2026-11-23 12:53:48,2026-11-23,12,Senin,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,2,30000,,putih,bawang,30000,Pelanggan 076
+PK-1436,436,2026-11-23 13:07:59,2026-11-23,13,Senin,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,3,45000,paha-bawah,putih,bawang,45000,Pelanggan 021
+PK-1437,437,2026-11-23 13:18:38,2026-11-23,13,Senin,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,sayap,putih,bawang,30000,Pelanggan 116
+PK-1437,437,2026-11-23 13:18:38,2026-11-23,13,Senin,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 116
+PK-1438,438,2026-11-23 13:22:46,2026-11-23,13,Senin,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 089
+PK-1439,439,2026-11-23 13:29:07,2026-11-23,13,Senin,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,ijo,15000,Pelanggan 130
+PK-1440,440,2026-11-23 13:53:56,2026-11-23,13,Senin,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,2,30000,,putih,bawang,30000,Pelanggan 013
+PK-1441,441,2026-11-23 13:58:47,2026-11-23,13,Senin,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,15000,Pelanggan 021
+PK-1442,442,2026-11-23 15:04:04,2026-11-23,15,Senin,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 054
+PK-1442,442,2026-11-23 15:04:04,2026-11-23,15,Senin,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,daun-jeruk,ijo,30000,Pelanggan 054
+PK-1443,443,2026-11-23 15:50:52,2026-11-23,15,Senin,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,putih,bawang,15000,Pelanggan 099
+PK-1444,444,2026-11-23 16:35:47,2026-11-23,16,Senin,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,daun-jeruk,ijo,17000,Pelanggan 074
+PK-1445,445,2026-11-23 20:46:05,2026-11-23,20,Senin,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,paha-bawah,daun-jeruk,ijo,30000,Pelanggan 051
+PK-1446,446,2026-11-24 9:14:13,2026-11-24,9,Selasa,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,putih,ijo,32000,Pelanggan 142
+PK-1446,446,2026-11-24 9:14:13,2026-11-24,9,Selasa,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-bawah,daun-jeruk,ijo,32000,Pelanggan 142
+PK-1447,447,2026-11-24 11:21:49,2026-11-24,11,Selasa,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-bawah,putih,ijo,30000,Pelanggan 074
+PK-1447,447,2026-11-24 11:21:49,2026-11-24,11,Selasa,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,sayap,putih,bawang,30000,Pelanggan 074
+PK-1448,448,2026-11-24 11:26:48,2026-11-24,11,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 054
+PK-1449,449,2026-11-24 12:15:10,2026-11-24,12,Selasa,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,putih,ijo,15000,Pelanggan 028
+PK-1450,450,2026-11-24 12:22:16,2026-11-24,12,Selasa,Dibatalkan,tidak,m5,Nasi Ayam Bumbu Madura,Makanan,17000,2,34000,paha-bawah,putih,ijo,34000,Pelanggan 134
+PK-1451,451,2026-11-24 12:31:46,2026-11-24,12,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 103
+PK-1452,452,2026-11-24 12:48:01,2026-11-24,12,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,dada,putih,bawang,30000,Pelanggan 064
+PK-1453,453,2026-11-24 12:54:06,2026-11-24,12,Selasa,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,ijo,30000,Pelanggan 130
+PK-1453,453,2026-11-24 12:54:06,2026-11-24,12,Selasa,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,daun-jeruk,ijo,30000,Pelanggan 130
+PK-1454,454,2026-11-24 13:05:54,2026-11-24,13,Selasa,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,3,51000,paha-atas,daun-jeruk,bawang,51000,Pelanggan 129
+PK-1455,455,2026-11-24 13:37:02,2026-11-24,13,Selasa,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,2,34000,dada,putih,bawang,34000,Pelanggan 078
+PK-1456,456,2026-11-24 13:50:39,2026-11-24,13,Selasa,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 071
+PK-1456,456,2026-11-24 13:50:39,2026-11-24,13,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,bawang,30000,Pelanggan 071
+PK-1457,457,2026-11-24 13:57:04,2026-11-24,13,Selasa,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,ijo,15000,Pelanggan 103
+PK-1458,458,2026-11-24 15:38:06,2026-11-24,15,Selasa,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,sayap,putih,ijo,47000,Pelanggan 047
+PK-1458,458,2026-11-24 15:38:06,2026-11-24,15,Selasa,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,paha-bawah,putih,ijo,47000,Pelanggan 047
+PK-1459,459,2026-11-24 18:04:07,2026-11-24,18,Selasa,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,daun-jeruk,bawang,30000,Pelanggan 076
+PK-1459,459,2026-11-24 18:04:07,2026-11-24,18,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,putih,ijo,30000,Pelanggan 076
+PK-1460,460,2026-11-24 18:11:24,2026-11-24,18,Selasa,Dibatalkan,tidak,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,putih,bawang,15000,Pelanggan 116
+PK-1461,461,2026-11-24 18:55:37,2026-11-24,18,Selasa,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,45000,Pelanggan 034
+PK-1461,461,2026-11-24 18:55:37,2026-11-24,18,Selasa,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,2,30000,,putih,bawang,45000,Pelanggan 034
+PK-1462,462,2026-11-24 19:30:27,2026-11-24,19,Selasa,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,paha-bawah,daun-jeruk,ijo,45000,Pelanggan 036
+PK-1462,462,2026-11-24 19:30:27,2026-11-24,19,Selasa,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,45000,Pelanggan 036
+PK-1463,463,2026-11-24 21:37:04,2026-11-24,21,Selasa,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,paha-bawah,putih,bawang,45000,Pelanggan 076
+PK-1463,463,2026-11-24 21:37:04,2026-11-24,21,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,bawang,45000,Pelanggan 076
+PK-1464,464,2026-11-25 11:01:23,2026-11-25,11,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,putih,ijo,15000,Pelanggan 123
+PK-1465,465,2026-11-25 11:24:58,2026-11-25,11,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 100
+PK-1466,466,2026-11-25 11:35:22,2026-11-25,11,Rabu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 063
+PK-1467,467,2026-11-25 12:02:21,2026-11-25,12,Rabu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-bawah,putih,bawang,30000,Pelanggan 079
+PK-1467,467,2026-11-25 12:02:21,2026-11-25,12,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 079
+PK-1468,468,2026-11-25 12:12:10,2026-11-25,12,Rabu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-bawah,daun-jeruk,ijo,15000,Pelanggan 073
+PK-1469,469,2026-11-25 12:12:46,2026-11-25,12,Rabu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-atas,daun-jeruk,ijo,30000,Pelanggan 021
+PK-1469,469,2026-11-25 12:12:46,2026-11-25,12,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-bawah,putih,bawang,30000,Pelanggan 021
+PK-1470,470,2026-11-25 12:19:35,2026-11-25,12,Rabu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,15000,Pelanggan 030
+PK-1471,471,2026-11-25 12:29:41,2026-11-25,12,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,dada,putih,bawang,60000,Pelanggan 094
+PK-1471,471,2026-11-25 12:29:41,2026-11-25,12,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,dada,daun-jeruk,bawang,60000,Pelanggan 094
+PK-1472,472,2026-11-25 12:31:22,2026-11-25,12,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,dada,putih,bawang,30000,Pelanggan 068
+PK-1473,473,2026-11-25 12:38:16,2026-11-25,12,Rabu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,dada,putih,ijo,45000,Pelanggan 041
+PK-1473,473,2026-11-25 12:38:16,2026-11-25,12,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,daun-jeruk,bawang,45000,Pelanggan 041
+PK-1474,474,2026-11-25 13:03:14,2026-11-25,13,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-atas,daun-jeruk,bawang,15000,Pelanggan 036
+PK-1475,475,2026-11-25 13:18:03,2026-11-25,13,Rabu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,paha-atas,daun-jeruk,ijo,17000,Pelanggan 137
+PK-1476,476,2026-11-25 13:19:53,2026-11-25,13,Rabu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-atas,putih,bawang,15000,Pelanggan 015
+PK-1477,477,2026-11-25 17:55:34,2026-11-25,17,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,3,45000,dada,putih,bawang,75000,Pelanggan 013
+PK-1477,477,2026-11-25 17:55:34,2026-11-25,17,Rabu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,dada,daun-jeruk,bawang,75000,Pelanggan 013
+PK-1478,478,2026-11-25 18:30:18,2026-11-25,18,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,dada,daun-jeruk,bawang,30000,Pelanggan 042
+PK-1479,479,2026-11-25 19:01:56,2026-11-25,19,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,daun-jeruk,ijo,30000,Pelanggan 076
+PK-1479,479,2026-11-25 19:01:56,2026-11-25,19,Rabu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,daun-jeruk,ijo,30000,Pelanggan 076
+PK-1480,480,2026-11-25 19:17:10,2026-11-25,19,Rabu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-atas,daun-jeruk,bawang,15000,Pelanggan 031
+PK-1481,481,2026-11-25 19:19:16,2026-11-25,19,Rabu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,putih,ijo,30000,Pelanggan 070
+PK-1481,481,2026-11-25 19:19:16,2026-11-25,19,Rabu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-bawah,daun-jeruk,ijo,30000,Pelanggan 070
+PK-1482,482,2026-11-25 19:31:47,2026-11-25,19,Rabu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,daun-jeruk,ijo,15000,Pelanggan 033
+PK-1483,483,2026-11-25 20:40:39,2026-11-25,20,Rabu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,3,45000,sayap,putih,bawang,45000,Pelanggan 064
+PK-1484,484,2026-11-26 8:26:53,2026-11-26,8,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,daun-jeruk,bawang,15000,Pelanggan 086
+PK-1485,485,2026-11-26 11:15:34,2026-11-26,11,Kamis,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,sayap,daun-jeruk,bawang,32000,Pelanggan 100
+PK-1485,485,2026-11-26 11:15:34,2026-11-26,11,Kamis,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,paha-atas,daun-jeruk,bawang,32000,Pelanggan 100
+PK-1486,486,2026-11-26 11:49:06,2026-11-26,11,Kamis,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,ijo,45000,Pelanggan 024
+PK-1486,486,2026-11-26 11:49:06,2026-11-26,11,Kamis,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,dada,daun-jeruk,bawang,45000,Pelanggan 024
+PK-1487,487,2026-11-26 12:10:47,2026-11-26,12,Kamis,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,15000,Pelanggan 138
+PK-1488,488,2026-11-26 12:22:04,2026-11-26,12,Kamis,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,paha-atas,putih,bawang,17000,Pelanggan 074
+PK-1489,489,2026-11-26 12:30:52,2026-11-26,12,Kamis,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,sayap,daun-jeruk,ijo,32000,Pelanggan 056
+PK-1489,489,2026-11-26 12:30:52,2026-11-26,12,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,ijo,32000,Pelanggan 056
+PK-1490,490,2026-11-26 12:34:44,2026-11-26,12,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,dada,daun-jeruk,bawang,45000,Pelanggan 110
+PK-1490,490,2026-11-26 12:34:44,2026-11-26,12,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,ijo,45000,Pelanggan 110
+PK-1491,491,2026-11-26 12:39:54,2026-11-26,12,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,daun-jeruk,bawang,15000,Pelanggan 148
+PK-1492,492,2026-11-26 12:41:47,2026-11-26,12,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 150
+PK-1493,493,2026-11-26 12:47:32,2026-11-26,12,Kamis,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,sayap,putih,bawang,17000,Pelanggan 108
+PK-1494,494,2026-11-26 13:00:10,2026-11-26,13,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,putih,bawang,15000,Pelanggan 117
+PK-1495,495,2026-11-26 13:00:50,2026-11-26,13,Kamis,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,paha-atas,putih,bawang,60000,Pelanggan 038
+PK-1495,495,2026-11-26 13:00:50,2026-11-26,13,Kamis,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,paha-bawah,putih,bawang,60000,Pelanggan 038
+PK-1496,496,2026-11-26 13:22:50,2026-11-26,13,Kamis,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 120
+PK-1497,497,2026-11-26 13:27:57,2026-11-26,13,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,sayap,putih,bawang,15000,Pelanggan 046
+PK-1498,498,2026-11-26 15:40:19,2026-11-26,15,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,dada,daun-jeruk,bawang,30000,Pelanggan 006
+PK-1499,499,2026-11-26 18:27:31,2026-11-26,18,Kamis,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,32000,Pelanggan 039
+PK-1499,499,2026-11-26 18:27:31,2026-11-26,18,Kamis,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,putih,bawang,32000,Pelanggan 039
+PK-1500,500,2026-11-26 18:56:49,2026-11-26,18,Kamis,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 144
+PK-1501,501,2026-11-26 19:18:22,2026-11-26,19,Kamis,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,ijo,30000,Pelanggan 077
+PK-1501,501,2026-11-26 19:18:22,2026-11-26,19,Kamis,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-atas,putih,bawang,30000,Pelanggan 077
+PK-1502,502,2026-11-26 19:28:59,2026-11-26,19,Kamis,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,daun-jeruk,ijo,15000,Pelanggan 090
+PK-1503,503,2026-11-26 19:30:10,2026-11-26,19,Kamis,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-bawah,putih,bawang,15000,Pelanggan 103
+PK-1504,504,2026-11-27 11:04:36,2026-11-27,11,Jumat,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,ijo,15000,Pelanggan 051
+PK-1505,505,2026-11-27 11:24:37,2026-11-27,11,Jumat,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 017
+PK-1506,506,2026-11-27 11:42:35,2026-11-27,11,Jumat,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,daun-jeruk,bawang,30000,Pelanggan 130
+PK-1506,506,2026-11-27 11:42:35,2026-11-27,11,Jumat,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,daun-jeruk,bawang,30000,Pelanggan 130
+PK-1507,507,2026-11-27 12:32:04,2026-11-27,12,Jumat,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,ijo,15000,Pelanggan 026
+PK-1508,508,2026-11-27 12:34:02,2026-11-27,12,Jumat,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,putih,bawang,15000,Pelanggan 007
+PK-1509,509,2026-11-27 12:41:10,2026-11-27,12,Jumat,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,paha-bawah,putih,bawang,45000,Pelanggan 129
+PK-1509,509,2026-11-27 12:41:10,2026-11-27,12,Jumat,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,sayap,putih,ijo,45000,Pelanggan 129
+PK-1510,510,2026-11-27 12:47:26,2026-11-27,12,Jumat,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,paha-atas,daun-jeruk,ijo,30000,Pelanggan 113
+PK-1511,511,2026-11-27 12:49:17,2026-11-27,12,Jumat,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,ijo,30000,Pelanggan 114
+PK-1511,511,2026-11-27 12:49:17,2026-11-27,12,Jumat,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,daun-jeruk,bawang,30000,Pelanggan 114
+PK-1512,512,2026-11-27 12:54:54,2026-11-27,12,Jumat,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,daun-jeruk,ijo,15000,Pelanggan 086
+PK-1513,513,2026-11-27 13:02:25,2026-11-27,13,Jumat,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,sayap,daun-jeruk,ijo,30000,Pelanggan 008
+PK-1513,513,2026-11-27 13:02:25,2026-11-27,13,Jumat,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,daun-jeruk,bawang,30000,Pelanggan 008
+PK-1514,514,2026-11-27 13:26:15,2026-11-27,13,Jumat,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,paha-bawah,daun-jeruk,bawang,30000,Pelanggan 066
+PK-1515,515,2026-11-27 13:26:32,2026-11-27,13,Jumat,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,dada,putih,bawang,30000,Pelanggan 032
+PK-1516,516,2026-11-27 13:48:18,2026-11-27,13,Jumat,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,sayap,putih,bawang,60000,Pelanggan 145
+PK-1516,516,2026-11-27 13:48:18,2026-11-27,13,Jumat,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,sayap,daun-jeruk,ijo,60000,Pelanggan 145
+PK-1517,517,2026-11-27 13:57:02,2026-11-27,13,Jumat,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 097
+PK-1518,518,2026-11-27 17:49:39,2026-11-27,17,Jumat,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-atas,putih,ijo,30000,Pelanggan 018
+PK-1518,518,2026-11-27 17:49:39,2026-11-27,17,Jumat,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 018
+PK-1519,519,2026-11-27 18:18:19,2026-11-27,18,Jumat,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,dada,putih,bawang,47000,Pelanggan 110
+PK-1519,519,2026-11-27 18:18:19,2026-11-27,18,Jumat,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,putih,bawang,47000,Pelanggan 110
+PK-1520,520,2026-11-27 18:36:22,2026-11-27,18,Jumat,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,sayap,daun-jeruk,bawang,60000,Pelanggan 142
+PK-1520,520,2026-11-27 18:36:22,2026-11-27,18,Jumat,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,dada,putih,bawang,60000,Pelanggan 142
+PK-1521,521,2026-11-27 18:41:23,2026-11-27,18,Jumat,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,daun-jeruk,bawang,15000,Pelanggan 108
+PK-1522,522,2026-11-27 18:53:45,2026-11-27,18,Jumat,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,daun-jeruk,ijo,15000,Pelanggan 007
+PK-1523,523,2026-11-27 19:04:40,2026-11-27,19,Jumat,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,ijo,15000,Pelanggan 020
+PK-1524,524,2026-11-27 19:11:15,2026-11-27,19,Jumat,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,daun-jeruk,bawang,15000,Pelanggan 005
+PK-1525,525,2026-11-27 19:54:17,2026-11-27,19,Jumat,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,daun-jeruk,bawang,30000,Pelanggan 032
+PK-1525,525,2026-11-27 19:54:17,2026-11-27,19,Jumat,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-bawah,daun-jeruk,bawang,30000,Pelanggan 032
+PK-1526,526,2026-11-27 20:05:01,2026-11-27,20,Jumat,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,dada,daun-jeruk,bawang,30000,Pelanggan 136
+PK-1527,527,2026-11-28 9:06:05,2026-11-28,9,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,sayap,putih,ijo,30000,Pelanggan 074
+PK-1527,527,2026-11-28 9:06:05,2026-11-28,9,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,daun-jeruk,bawang,30000,Pelanggan 074
+PK-1528,528,2026-11-28 9:56:29,2026-11-28,9,Sabtu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,paha-atas,putih,bawang,30000,Pelanggan 088
+PK-1529,529,2026-11-28 10:26:48,2026-11-28,10,Sabtu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,daun-jeruk,bawang,17000,Pelanggan 028
+PK-1530,530,2026-11-28 11:31:42,2026-11-28,11,Sabtu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,paha-atas,putih,bawang,30000,Pelanggan 109
+PK-1531,531,2026-11-28 12:22:29,2026-11-28,12,Sabtu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 067
+PK-1532,532,2026-11-28 12:23:44,2026-11-28,12,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 030
+PK-1533,533,2026-11-28 12:39:44,2026-11-28,12,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 046
+PK-1534,534,2026-11-28 12:40:36,2026-11-28,12,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,sayap,putih,bawang,15000,Pelanggan 145
+PK-1535,535,2026-11-28 12:42:06,2026-11-28,12,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,daun-jeruk,bawang,30000,Pelanggan 119
+PK-1535,535,2026-11-28 12:42:06,2026-11-28,12,Sabtu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,ijo,30000,Pelanggan 119
+PK-1536,536,2026-11-28 12:45:36,2026-11-28,12,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,paha-bawah,putih,bawang,30000,Pelanggan 083
+PK-1537,537,2026-11-28 12:50:02,2026-11-28,12,Sabtu,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,15000,Pelanggan 048
+PK-1538,538,2026-11-28 13:17:55,2026-11-28,13,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,paha-bawah,putih,bawang,30000,Pelanggan 117
+PK-1539,539,2026-11-28 13:42:59,2026-11-28,13,Sabtu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,ijo,30000,Pelanggan 039
+PK-1539,539,2026-11-28 13:42:59,2026-11-28,13,Sabtu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-bawah,putih,ijo,30000,Pelanggan 039
+PK-1540,540,2026-11-28 13:45:24,2026-11-28,13,Sabtu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,daun-jeruk,ijo,17000,Pelanggan 093
+PK-1541,541,2026-11-28 16:10:05,2026-11-28,16,Sabtu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 113
+PK-1542,542,2026-11-28 16:48:33,2026-11-28,16,Sabtu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-bawah,putih,bawang,15000,Pelanggan 144
+PK-1543,543,2026-11-28 17:29:24,2026-11-28,17,Sabtu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-atas,putih,bawang,15000,Pelanggan 062
+PK-1544,544,2026-11-28 18:07:09,2026-11-28,18,Sabtu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 140
+PK-1545,545,2026-11-28 18:24:39,2026-11-28,18,Sabtu,Dibatalkan,tidak,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,putih,bawang,15000,Pelanggan 102
+PK-1546,546,2026-11-28 18:55:33,2026-11-28,18,Sabtu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 037
+PK-1547,547,2026-11-28 19:13:43,2026-11-28,19,Sabtu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 116
+PK-1548,548,2026-11-28 19:26:33,2026-11-28,19,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,3,45000,dada,putih,ijo,60000,Pelanggan 093
+PK-1548,548,2026-11-28 19:26:33,2026-11-28,19,Sabtu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,ijo,60000,Pelanggan 093
+PK-1549,549,2026-11-28 21:56:42,2026-11-28,21,Sabtu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,dada,putih,bawang,30000,Pelanggan 135
+PK-1550,550,2026-11-29 8:05:11,2026-11-29,8,Minggu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,paha-atas,daun-jeruk,ijo,30000,Pelanggan 054
+PK-1551,551,2026-11-29 9:59:06,2026-11-29,9,Minggu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 138
+PK-1552,552,2026-11-29 10:31:55,2026-11-29,10,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,ijo,45000,Pelanggan 129
+PK-1552,552,2026-11-29 10:31:55,2026-11-29,10,Minggu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,dada,putih,bawang,45000,Pelanggan 129
+PK-1553,553,2026-11-29 11:02:27,2026-11-29,11,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,ijo,15000,Pelanggan 132
+PK-1554,554,2026-11-29 11:53:46,2026-11-29,11,Minggu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,sayap,putih,bawang,15000,Pelanggan 072
+PK-1555,555,2026-11-29 12:03:47,2026-11-29,12,Minggu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,paha-bawah,putih,bawang,17000,Pelanggan 095
+PK-1556,556,2026-11-29 12:20:03,2026-11-29,12,Minggu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-atas,putih,bawang,15000,Pelanggan 024
+PK-1557,557,2026-11-29 12:27:01,2026-11-29,12,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,dada,putih,ijo,30000,Pelanggan 050
+PK-1558,558,2026-11-29 12:42:47,2026-11-29,12,Minggu,Dibatalkan,tidak,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 093
+PK-1559,559,2026-11-29 12:48:41,2026-11-29,12,Minggu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,daun-jeruk,bawang,15000,Pelanggan 082
+PK-1560,560,2026-11-29 13:28:27,2026-11-29,13,Minggu,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,putih,bawang,17000,Pelanggan 128
+PK-1561,561,2026-11-29 13:42:39,2026-11-29,13,Minggu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 129
+PK-1562,562,2026-11-29 13:46:45,2026-11-29,13,Minggu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 061
+PK-1563,563,2026-11-29 16:12:24,2026-11-29,16,Minggu,Dibatalkan,tidak,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-atas,daun-jeruk,bawang,15000,Pelanggan 034
+PK-1564,564,2026-11-29 19:14:54,2026-11-29,19,Minggu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-atas,putih,ijo,15000,Pelanggan 083
+PK-1565,565,2026-11-29 19:45:16,2026-11-29,19,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,ijo,15000,Pelanggan 034
+PK-1566,566,2026-11-29 20:05:41,2026-11-29,20,Minggu,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,daun-jeruk,bawang,15000,Pelanggan 080
+PK-1567,567,2026-11-29 20:55:33,2026-11-29,20,Minggu,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,sayap,putih,bawang,30000,Pelanggan 135
+PK-1568,568,2026-11-29 21:15:50,2026-11-29,21,Minggu,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 132
+PK-1568,568,2026-11-29 21:15:50,2026-11-29,21,Minggu,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,daun-jeruk,ijo,30000,Pelanggan 132
+PK-1569,569,2026-11-30 8:42:43,2026-11-30,8,Senin,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,dada,daun-jeruk,bawang,45000,Pelanggan 095
+PK-1569,569,2026-11-30 8:42:43,2026-11-30,8,Senin,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-bawah,putih,ijo,45000,Pelanggan 095
+PK-1570,570,2026-11-30 11:05:47,2026-11-30,11,Senin,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,sayap,putih,bawang,17000,Pelanggan 129
+PK-1571,571,2026-11-30 11:07:23,2026-11-30,11,Senin,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,ijo,30000,Pelanggan 008
+PK-1571,571,2026-11-30 11:07:23,2026-11-30,11,Senin,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,daun-jeruk,bawang,30000,Pelanggan 008
+PK-1572,572,2026-11-30 11:29:59,2026-11-30,11,Senin,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,ijo,15000,Pelanggan 037
+PK-1573,573,2026-11-30 11:36:14,2026-11-30,11,Senin,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-bawah,putih,ijo,15000,Pelanggan 126
+PK-1574,574,2026-11-30 11:39:55,2026-11-30,11,Senin,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 144
+PK-1575,575,2026-11-30 11:48:56,2026-11-30,11,Senin,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,daun-jeruk,ijo,30000,Pelanggan 064
+PK-1575,575,2026-11-30 11:48:56,2026-11-30,11,Senin,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,daun-jeruk,bawang,30000,Pelanggan 064
+PK-1576,576,2026-11-30 12:05:25,2026-11-30,12,Senin,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-bawah,daun-jeruk,ijo,45000,Pelanggan 023
+PK-1576,576,2026-11-30 12:05:25,2026-11-30,12,Senin,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,paha-atas,daun-jeruk,ijo,45000,Pelanggan 023
+PK-1577,577,2026-11-30 12:13:29,2026-11-30,12,Senin,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-atas,putih,bawang,15000,Pelanggan 107
+PK-1578,578,2026-11-30 12:15:06,2026-11-30,12,Senin,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,daun-jeruk,bawang,15000,Pelanggan 085
+PK-1579,579,2026-11-30 12:20:39,2026-11-30,12,Senin,Dibatalkan,tidak,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-bawah,putih,ijo,15000,Pelanggan 059
+PK-1580,580,2026-11-30 12:33:30,2026-11-30,12,Senin,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,paha-bawah,putih,ijo,17000,Pelanggan 109
+PK-1581,581,2026-11-30 12:54:39,2026-11-30,12,Senin,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,daun-jeruk,bawang,15000,Pelanggan 068
+PK-1582,582,2026-11-30 13:14:10,2026-11-30,13,Senin,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,sayap,putih,bawang,30000,Pelanggan 102
+PK-1583,583,2026-11-30 13:43:24,2026-11-30,13,Senin,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,paha-bawah,daun-jeruk,ijo,15000,Pelanggan 080
+PK-1584,584,2026-11-30 18:08:14,2026-11-30,18,Senin,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,dada,putih,bawang,30000,Pelanggan 042
+PK-1585,585,2026-11-30 18:16:49,2026-11-30,18,Senin,Dibatalkan,tidak,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,paha-bawah,putih,bawang,47000,Pelanggan 018
+PK-1585,585,2026-11-30 18:16:49,2026-11-30,18,Senin,Dibatalkan,tidak,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,dada,putih,ijo,47000,Pelanggan 018
+PK-1586,586,2026-11-30 19:30:43,2026-11-30,19,Senin,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,dada,putih,ijo,30000,Pelanggan 009
+PK-1587,587,2026-11-30 19:40:35,2026-11-30,19,Senin,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,ijo,15000,Pelanggan 150
+PK-1588,588,2026-11-30 21:46:44,2026-11-30,21,Senin,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,2,30000,paha-atas,putih,bawang,30000,Pelanggan 123
+PK-1589,589,2026-12-01 8:11:30,2026-12-01,8,Selasa,Selesai,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,ijo,15000,Pelanggan 147
+PK-1590,590,2026-12-01 10:07:56,2026-12-01,10,Selasa,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,15000,Pelanggan 034
+PK-1591,591,2026-12-01 10:42:41,2026-12-01,10,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,paha-bawah,daun-jeruk,ijo,30000,Pelanggan 064
+PK-1592,592,2026-12-01 11:13:16,2026-12-01,11,Selasa,Diproses,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,ijo,15000,Pelanggan 084
+PK-1593,593,2026-12-01 11:36:31,2026-12-01,11,Selasa,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,1,15000,paha-bawah,daun-jeruk,bawang,15000,Pelanggan 050
+PK-1594,594,2026-12-01 12:13:09,2026-12-01,12,Selasa,Selesai,ya,m3,Nasi Ayam Bakar Kalasan,Makanan,15000,2,30000,dada,putih,bawang,30000,Pelanggan 001
+PK-1595,595,2026-12-01 12:26:56,2026-12-01,12,Selasa,Menunggu,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,sayap,putih,bawang,30000,Pelanggan 069
+PK-1596,596,2026-12-01 12:47:18,2026-12-01,12,Selasa,Diproses,ya,m4,Nasi Chicken Katsu,Makanan,15000,2,30000,dada,putih,bawang,30000,Pelanggan 007
+PK-1597,597,2026-12-01 12:49:27,2026-12-01,12,Selasa,Diproses,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-bawah,daun-jeruk,bawang,15000,Pelanggan 106
+PK-1598,598,2026-12-01 12:57:21,2026-12-01,12,Selasa,Dibatalkan,tidak,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,daun-jeruk,ijo,30000,Pelanggan 051
+PK-1598,598,2026-12-01 12:57:21,2026-12-01,12,Selasa,Dibatalkan,tidak,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-atas,putih,ijo,30000,Pelanggan 051
+PK-1599,599,2026-12-01 13:08:39,2026-12-01,13,Selasa,Menunggu,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,dada,putih,bawang,30000,Pelanggan 061
+PK-1599,599,2026-12-01 13:08:39,2026-12-01,13,Selasa,Menunggu,ya,m2,Nasi Ayam Goreng Bawang Putih,Makanan,15000,1,15000,paha-atas,putih,bawang,30000,Pelanggan 061
+PK-1600,600,2026-12-01 13:24:41,2026-12-01,13,Selasa,Diproses,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-bawah,daun-jeruk,ijo,15000,Pelanggan 100
+PK-1601,601,2026-12-01 13:48:10,2026-12-01,13,Selasa,Selesai,ya,m4,Nasi Chicken Katsu,Makanan,15000,1,15000,dada,putih,bawang,15000,Pelanggan 127
+PK-1602,602,2026-12-01 13:51:19,2026-12-01,13,Selasa,Menunggu,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,2,30000,dada,putih,bawang,30000,Pelanggan 005
+PK-1603,603,2026-12-01 14:02:51,2026-12-01,14,Selasa,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,paha-bawah,putih,ijo,17000,Pelanggan 022
+PK-1604,604,2026-12-01 18:06:42,2026-12-01,18,Selasa,Selesai,ya,m6,Nasi Dori Katsu,Makanan,15000,1,15000,,putih,bawang,15000,Pelanggan 046
+PK-1605,605,2026-12-01 18:57:45,2026-12-01,18,Selasa,Selesai,ya,m5,Nasi Ayam Bumbu Madura,Makanan,17000,1,17000,paha-bawah,putih,bawang,32000,Pelanggan 032
+PK-1605,605,2026-12-01 18:57:45,2026-12-01,18,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,dada,daun-jeruk,bawang,32000,Pelanggan 032
+PK-1606,606,2026-12-01 19:17:03,2026-12-01,19,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,3,45000,paha-bawah,putih,bawang,45000,Pelanggan 135
+PK-1607,607,2026-12-01 19:57:24,2026-12-01,19,Selasa,Dibatalkan,tidak,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,ijo,30000,Pelanggan 141
+PK-1607,607,2026-12-01 19:57:24,2026-12-01,19,Selasa,Dibatalkan,tidak,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,bawang,30000,Pelanggan 141
+PK-1608,608,2026-12-01 21:22:12,2026-12-01,21,Selasa,Selesai,ya,m1,Nasi Ayam Goreng Kremes,Makanan,15000,1,15000,paha-atas,putih,ijo,15000,Pelanggan 071

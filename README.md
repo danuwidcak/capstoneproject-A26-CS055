@@ -47,6 +47,8 @@ npm run db:init
 npm run db:seed
 ```
 
+Setiap backend dimulai, master menu dan transaksi historis otomatis disinkronkan dari CSV di `data-science/data/`. Untuk sinkronisasi langsung tanpa restart, jalankan `npm --prefix backend run db:import-menus` dan `npm --prefix backend run db:import-transactions`.
+
 Jalankan backend:
 
 ```bash
@@ -102,6 +104,8 @@ Ganti password awal dan `JWT_SECRET` sebelum aplikasi digunakan di lingkungan pr
 | POST | `/api/orders` | Publik | Membuat pesanan baru |
 | PATCH | `/api/orders/:id/status` | Admin | Mengubah status pesanan |
 | GET | `/api/reports/summary` | Admin | Ringkasan dashboard |
+| GET | `/api/reports/analytics` | Admin | Analitik transaksi live 7 hari terakhir |
+| GET | `/api/reports/data-science` | Admin | Analitik seluruh transaksi historis dan live |
 | GET | `/api/ai/insights` | Admin | Insight berbasis statistik penjualan |
 
 Endpoint admin membutuhkan header `Authorization: Bearer <token>`.
@@ -115,6 +119,7 @@ Endpoint admin membutuhkan header `Authorization: Bearer <token>`.
 - Penghapusan menu tidak menghapus nama dan harga menu dari riwayat transaksi karena rincian pesanan menyimpan snapshot data menu.
 - Endpoint pelacakan pesanan dan daftar menu tetap dapat diakses tanpa login.
 - Endpoint insight menghitung rekomendasi sederhana dari statistik penjualan. Endpoint ini belum terhubung ke penyedia AI eksternal.
+- Tab **Dashboard Analitik** pada aplikasi React menyediakan analitik transaksi live dan tab **Analitik Data Science** yang membaca KPI, tren harian/jam, status pesanan, performa menu, serta preferensi pelanggan dari database. Backend menyinkronkan histori `transaksi_flat.csv` saat mulai; data live dan historis disertakan dalam analitik tersebut.
 - Jika `VITE_API_BASE_URL` kosong, frontend tetap menggunakan Mock API `localStorage` untuk pengembangan lokal.
 
 ## 6. Pengujian frontend

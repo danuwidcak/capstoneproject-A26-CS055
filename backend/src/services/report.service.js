@@ -200,6 +200,113 @@ export async function getDashboardAnalytics() {
   };
 }
 
+export async function getDataScienceAnalytics() {
+  const [[totals]] = await pool.query(
+    `SELECT COUNT(*) AS totalOrders,
+            COALESCE(SUM(CASE WHEN status = 'Dibatalkan' THEN 1 ELSE 0 END), 0) AS cancelledOrders,
+            COALESCE(SUM(CASE WHEN status <> 'Dibatalkan' THEN total_amount ELSE 0 END), 0) AS revenue,
+            COALESCE(SUM(CASE WHEN status <> 'Dibatalkan' THEN total_items ELSE 0 END), 0) AS totalItems,
+            MIN(DATE_FORMAT(DATE_ADD(created_at, INTERVAL 7 HOUR), '%Y-%m-%d')) AS startDate,
+            MAX(DATE_FORMAT(DATE_ADD(created_at, INTERVAL 7 HOUR), '%Y-%m-%d')) AS endDate
+     FROM orders`
+  );
+  const [dailyRows] = await pool.query(
+    `SELECT DATE_FORMAT(DATE_ADD(created_at, INTERVAL 7 HOUR), '%Y-%m-%d') AS date,
+            SUM(CASE WHEN status <> 'Dibatalkan' THEN total_amount ELSE 0 END) AS revenue,
+            COUNT(*) AS orders,
+            SUM(CASE WHEN status <> 'Dibatalkan' THEN total_items ELSE 0 END) AS items
+     FROM orders
+     GROUP BY DATE_FORMAT(DATE_ADD(created_at, INTERVAL 7 HOUR), '%Y-%m-%d')
+     ORDER BY date ASC`
+  );
+  const [hourlyRows] = await pool.query(
+    `SELECT HOUR(DATE_ADD(created_at, INTERVAL 7 HOUR)) AS hour,
+            SUM(CASE WHEN status <> 'Dibatalkan' THEN 1 ELSE 0 END) AS orders,
+            SUM(CASE WHEN status <> 'Dibatalkan' THEN total_amount ELSE 0 END) AS revenue
+     FROM orders
+     GROUP BY HOUR(DATE_ADD(created_at, INTERVAL 7 HOUR))
+     ORDER BY hour ASC`
+  );
+  const [statusRows] = await pool.query(
+    `SELECT status, COUNT(*) AS orders
+     FROM orders
+     GROUP BY status
+     ORDER BY FIELD(status, 'Menunggu', 'Diproses', 'Selesai', 'Dibatalkan'), status`
+  );
+  const [menuRows] = await pool.query(
+    `SELECT oi.menu_name AS name, MAX(m.category) AS category,
+            SUM(oi.qty) AS qty, SUM(oi.subtotal) AS revenue,
+            COUNT(DISTINCT o.id) AS orders
+     FROM order_items oi
+     INNER JOIN orders o ON o.id = oi.order_id
+     LEFT JOIN menus m ON m.id = oi.menu_id
+     WHERE o.status <> 'Dibatalkan'
+     GROUP BY oi.menu_name
+     ORDER BY qty DESC, revenue DESC`
+  );
+  const preferenceQueries = [
+    { title: 'Bagian Ayam', path: '$.chickenPart' },
+    { title: 'Jenis Nasi', path: '$.jenisNasi' },
+    { title: 'Pilihan Sambal', path: '$.sambal' },
+  ];
+  const preferences = await Promise.all(preferenceQueries.map(async ({ title, path }) => {
+    const [rows] = await pool.execute(
+      `SELECT JSON_UNQUOTE(JSON_EXTRACT(oi.options, ?)) AS label, SUM(oi.qty) AS qty
+       FROM order_items oi
+       INNER JOIN orders o ON o.id = oi.order_id
+       WHERE o.status <> 'Dibatalkan'
+         AND JSON_EXTRACT(oi.options, ?) IS NOT NULL
+       GROUP BY JSON_UNQUOTE(JSON_EXTRACT(oi.options, ?))
+       ORDER BY qty DESC, label ASC`,
+      [path, path, path]
+    );
+    return {
+      title,
+      items: rows.map((row) => ({ label: row.label, qty: Number(row.qty) })),
+    };
+  }));
+
+  const totalOrders = Number(totals.totalOrders || 0);
+  const revenue = Number(totals.revenue || 0);
+  const validOrders = totalOrders - Number(totals.cancelledOrders || 0);
+  return {
+    period: {
+      startDate: totals.startDate || '',
+      endDate: totals.endDate || '',
+    },
+    metrics: {
+      totalOrders,
+      revenue,
+      totalItems: Number(totals.totalItems || 0),
+      averageOrderValue: validOrders ? Math.round(revenue / validOrders) : 0,
+      cancelledOrders: Number(totals.cancelledOrders || 0),
+    },
+    dailySales: dailyRows.map((row) => ({
+      date: row.date,
+      revenue: Number(row.revenue),
+      orders: Number(row.orders),
+      items: Number(row.items),
+    })),
+    hourlySales: hourlyRows.map((row) => ({
+      hour: Number(row.hour),
+      orders: Number(row.orders),
+      revenue: Number(row.revenue),
+    })),
+    statuses: statusRows.map((row) => ({
+      status: row.status,
+      orders: Number(row.orders),
+    })),
+    topMenus: menuRows.map((row) => ({
+      name: row.name,
+      category: row.category || '',
+      qty: Number(row.qty),
+      revenue: Number(row.revenue),
+      orders: Number(row.orders),
+    })),
+    preferences,
+  };
+}
+
 function formatRupiahForInsight(value) {
   return `Rp${Number(value).toLocaleString('id-ID')}`;
 }

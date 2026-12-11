@@ -7,6 +7,7 @@ import { createServer } from 'vite';
 let vite;
 let DashboardPage;
 let DashboardAnalytics;
+let analyticsSnapshot;
 
 const SAMPLE_SUMMARY = {
   totalRevenue: 450000,
@@ -44,6 +45,7 @@ before(async () => {
   });
   ({ default: DashboardPage } = await vite.ssrLoadModule('/src/pages/DashboardPage.jsx'));
   ({ default: DashboardAnalytics } = await vite.ssrLoadModule('/src/components/organisms/DashboardAnalytics.jsx'));
+  ({ analyticsSnapshot } = await vite.ssrLoadModule('/src/data-science/analyticsSnapshot.js'));
 });
 
 after(async () => {
@@ -123,5 +125,35 @@ test('DashboardAnalytics merender KPI, tren 7 hari, kontributor pendapatan, insi
     assert.ok(html.includes(text), `Dashboard analitik harus menampilkan ${text}`);
   }
   assert.equal((html.match(/role="listitem"/g) || []).length, 7);
+  assertAllSvgsHidden(html);
+});
+
+test('DashboardAnalytics merender analitik Data Science dari data yang diberikan', () => {
+  const html = renderToStaticMarkup(
+    React.createElement(DashboardAnalytics, {
+      dataScienceData: analyticsSnapshot,
+      initialTab: 'dataset',
+    })
+  );
+
+  for (const text of [
+    'Analitik Transaksi Live',
+    'Analitik Data Science',
+    'Ringkasan transaksi historis',
+    'Penjualan Dibayar',
+    'Tren Penjualan Harian',
+    'Distribusi Status Pesanan',
+    'Performa Menu Terlaris',
+    'Jam Pesanan Tersibuk',
+    'Preferensi Bagian Ayam',
+    'Preferensi Jenis Nasi',
+    'Preferensi Pilihan Sambal',
+    'Nasi Ayam Goreng Kremes',
+    'Sumber: transaksi Data Science tersinkron di backend.',
+  ]) {
+    assert.ok(html.includes(text), `Dashboard Data Science harus menampilkan ${text}`);
+  }
+  assert.ok(html.includes('Rp13.200.000'));
+  assert.ok(html.includes('538'));
   assertAllSvgsHidden(html);
 });

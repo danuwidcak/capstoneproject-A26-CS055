@@ -37,12 +37,15 @@ CREATE TABLE IF NOT EXISTS orders (
   status VARCHAR(20) NOT NULL DEFAULT 'Menunggu',
   total_items INT UNSIGNED NOT NULL DEFAULT 0,
   total_amount BIGINT UNSIGNED NOT NULL DEFAULT 0,
+  source VARCHAR(30) NOT NULL DEFAULT 'live',
+  source_order_id BIGINT UNSIGNED NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   PRIMARY KEY (id),
   UNIQUE KEY uq_orders_code (code),
   KEY idx_orders_created_at (created_at),
-  KEY idx_orders_status (status)
+  KEY idx_orders_status (status),
+  KEY idx_orders_source (source)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 CREATE TABLE IF NOT EXISTS order_items (

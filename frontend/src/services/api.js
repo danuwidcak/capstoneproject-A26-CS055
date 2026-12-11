@@ -15,6 +15,7 @@ import {
   validateTrackCode,
 } from '../utils/validation.js';
 import { SEED_MENUS, SEED_ORDERS } from './seedData.js';
+import { analyticsSnapshot } from '../data-science/analyticsSnapshot.js';
 import {
   STORAGE_KEYS,
   clearAllSessionStores,
@@ -430,6 +431,11 @@ export const orderApi = {
 };
 
 export const reportApi = {
+  async getDataScienceAnalytics() {
+    if (!USE_MOCK) return request('/reports/data-science');
+    return analyticsSnapshot;
+  },
+
   async getDashboardAnalytics() {
     if (!USE_MOCK) return request('/reports/analytics');
 

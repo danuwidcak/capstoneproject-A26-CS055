@@ -9,8 +9,11 @@
   "scripts": {
     "dev": "node --watch src/server.js",
     "start": "node src/server.js",
+    "test": "node --test",
     "db:init": "node src/init-db.js",
-    "db:seed": "node src/seed.js"
+    "db:seed": "node src/seed.js",
+    "db:import-menus": "node src/import-menus.js",
+    "db:import-transactions": "node src/import-transactions.js"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
